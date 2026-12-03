@@ -2,11 +2,11 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [বাংলা](README.bn.md) · **Português** · [Bahasa Indonesia](README.id.md)
 
-Transforme um vídeo em GIF, edite um GIF que você já tem ou salve o resultado como WebP ou WebM, bem menores. O OrcaGif é um único arquivo HTML. Tudo roda localmente no seu navegador: sem envio de arquivos, sem conta, sem cookies.
+Transforme um vídeo em GIF, crie um GIF a partir de imagens separadas, edite um GIF que você já tem ou salve o resultado como WebP ou WebM, bem menores. O OrcaGif é um único arquivo HTML. Tudo roda localmente no seu navegador: sem envio de arquivos, sem conta, sem cookies.
 
 ## Início rápido
 1. Abra `OrcaGif.html` no seu navegador.
-2. Escolha uma guia no topo: **🎬 Vídeo para GIF** (criar um GIF a partir de um vídeo) ou **🎨 Editor de GIF** (editar um GIF, imagem, vídeo, WebP ou WebM que você já tem).
+2. Escolha uma guia no topo: **🎬 Vídeo para GIF** (criar um GIF a partir de um vídeo), **🖼️ Imagens para GIF** (juntar várias imagens) ou **🎨 Editor de GIF** (editar um GIF, imagem, vídeo, WebP ou WebM que você já tem).
 3. Escolha o tipo de arquivo (GIF, WebP ou WebM), clique no botão azul e baixe o resultado.
 
 > O guia “Como funciona – guia rápido e perguntas frequentes” no topo da página explica os mesmos passos em palavras simples, nos 10 idiomas.
@@ -15,7 +15,7 @@ Transforme um vídeo em GIF, edite um GIF que você já tem ou salve o resultado
 - **GIF** funciona em qualquer lugar (chats, fóruns, e-mail), mas os arquivos são maiores. Na dúvida, escolha GIF.
 - **WebP** é bem menor que o GIF, tem melhor aparência e pode ter fundo transparente. Todos os navegadores atuais o exibem; alguns programas antigos não.
 - **WebM** é o menor e mais fluido, mas é um vídeo: sem fundo transparente, e criá-lo leva mais tempo do que o próprio trecho (é gravado em tempo real – mantenha a guia em primeiro plano).
-- **Qualidade** (WebP e WebM): alta, média ou baixa. Qualidade menor gera um arquivo menor.
+- **Qualidade** (WebP e WebM): muito alta, alta, média ou baixa. Qualidade menor gera um arquivo menor. A qualidade muito alta fica mais próxima do original, mas o arquivo é o maior. O GIF não tem ajuste de qualidade, porque só pode usar 256 cores por imagem.
 - Se WebP ou WebM estiver esmaecido, seu navegador não consegue criar esse formato. Use uma versão atual do Chrome, Edge ou Firefox.
 
 ## Criar um GIF a partir de um vídeo – passo a passo
@@ -25,6 +25,14 @@ Transforme um vídeo em GIF, edite um GIF que você já tem ou salve o resultado
 4. Defina a **Largura de saída** (a largura do GIF; 480 é um bom começo) e os **FPS** (quadros por segundo; 15 parece fluido). Números menores geram um arquivo menor.
 5. Escolha o tipo de arquivo e clique no botão azul. Mantenha a guia em primeiro plano até a barra encher.
 6. Clique no botão azul de download. Se for um GIF, você pode antes clicar em **Editar no editor de GIF** para adicionar texto.
+
+## Criar um GIF a partir de imagens – passo a passo
+1. Clique na guia **🖼️ Imagens para GIF**.
+2. Adicione suas imagens (PNG, JPG, WebP, GIF ou BMP): pelo botão ou arrastando-as para a página. São aceitas até 1000 imagens.
+3. Coloque-as na ordem certa. **Ordenar por nome** organiza corretamente os arquivos numerados (1, 2, 10 …). Use as setas, ou arraste uma imagem na faixa, para movê-la. ✕ a remove.
+4. Defina **Imagens por segundo** (a velocidade da animação), a **Largura de saída** e, se quiser, **Inverter** ou **Ida e volta**. **Ajustar / Preencher / Esticar** define como imagens de outro formato são posicionadas. O **Fundo** pode ser transparente, branco ou preto.
+5. Escolha o tipo de arquivo e clique no botão azul. Se for um GIF, antes você pode clicar em **Editar no editor de GIF** para adicionar texto.
+6. Clique no botão azul de download.
 
 ## Editar um GIF que você já tem
 1. Abra a guia **🎨 Editor de GIF** e escolha seu arquivo à esquerda: um GIF, imagem, vídeo, **WebP animado** ou **WebM**. Arrastar e soltar também funciona.

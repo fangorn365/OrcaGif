@@ -50,7 +50,7 @@ dialog{background:var(--p);color:var(--t);border:1px solid var(--b);border-radiu
 #sl{-webkit-appearance:none;appearance:none;background:transparent;height:18px;margin:0;padding:0;border:0}#sl::-webkit-slider-runnable-track{height:6px;background:#3a3f49;border-radius:3px}#sl::-webkit-slider-thumb{-webkit-appearance:none;box-sizing:border-box;width:16px;height:16px;margin-top:-5px;border-radius:50%;background:var(--a);border:2px solid #fff}#sl::-moz-range-track{height:6px;background:#3a3f49;border-radius:3px}#sl::-moz-range-thumb{box-sizing:border-box;width:16px;height:16px;border-radius:50%;background:var(--a);border:2px solid #fff}
 #ll::-webkit-scrollbar,#stage::-webkit-scrollbar{width:16px;height:16px}#ll::-webkit-scrollbar-track,#stage::-webkit-scrollbar-track{background:#1b1d22;border-left:1px solid var(--b)}#ll::-webkit-scrollbar-thumb,#stage::-webkit-scrollbar-thumb{background:#7a8496;border-radius:8px;border:3px solid #1b1d22}#ll::-webkit-scrollbar-thumb:hover,#stage::-webkit-scrollbar-thumb:hover{background:var(--a)}#stage::-webkit-scrollbar-corner{background:#1b1d22}@supports not selector(::-webkit-scrollbar){#ll,#stage{scrollbar-width:auto;scrollbar-color:#7a8496 #1b1d22}}
 aside{grid-area:2/1;padding-right:26px;scrollbar-width:none}aside::-webkit-scrollbar{display:none}main{grid-area:2/2}
-#asb,#vasb{grid-area:2/1;justify-self:end;width:16px;height:100%;position:relative;z-index:5;background:#1b1d22;border-left:1px solid var(--b);touch-action:none;visibility:hidden}#asbt,#vasbt{position:absolute;left:2px;right:2px;top:0;min-height:30px;border-radius:8px;background:#7a8496;cursor:pointer}#asbt:hover,#asbt.dr,#vasbt:hover,#vasbt.dr{background:var(--a)}
+#asb,#vasb,#fasb{grid-area:2/1;justify-self:end;width:16px;height:100%;position:relative;z-index:5;background:#1b1d22;border-left:1px solid var(--b);touch-action:none;visibility:hidden}#asbt,#vasbt,#fasbt{position:absolute;left:2px;right:2px;top:0;min-height:30px;border-radius:8px;background:#7a8496;cursor:pointer}#asbt:hover,#asbt.dr,#vasbt:hover,#vasbt.dr,#fasbt:hover,#fasbt.dr{background:var(--a)}
 .owv{margin-left:6px;color:var(--a);font-weight:600}
 /* Kopfleiste: Tabs + Sprache */
 header#top{grid-column:1/-1;grid-row:1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:6px 10px;background:var(--p);border-bottom:1px solid var(--b)}
@@ -58,7 +58,7 @@ header#top{grid-column:1/-1;grid-row:1;display:flex;flex-wrap:wrap;align-items:c
 header .lg{margin-left:auto}header .lg button{padding:4px 10px}
 .lgs{display:none;margin:0 0 0 auto;align-items:center;gap:6px;font-size:17px}.lgs select{padding:5px 12px;font-size:13px;font-weight:600;border-radius:999px;border:1px solid #9cc9ff;background:#1f2228;box-shadow:0 0 0 3px #4c9dff44;cursor:pointer}
 @media (max-width:1319px){header .lg{display:none}.lgs{display:inline-flex}}
-body.v .ew{display:none!important}body:not(.v) .vw{display:none!important}
+body.v .ew,body.f .ew{display:none!important}body:not(.v) .vw{display:none!important}body:not(.f) .fw{display:none!important}
 #bcan{margin-top:12px}
 /* Ansicht: Video zu GIF */
 #vstage{flex:1;min-height:0;position:relative;display:flex;background:#000;padding:8px}#vv{width:100%;height:100%;object-fit:contain;background:#000}
@@ -90,9 +90,29 @@ body.v .ew{display:none!important}body:not(.v) .vw{display:none!important}
 .fmtbox .sg button:disabled{opacity:.35;cursor:not-allowed}
 .fmtbox small{display:block;margin:6px 0 4px;line-height:1.4}.fmtbox label{margin:4px 0}
 textarea.flash{box-shadow:0 0 0 3px var(--a)}
+/* Ansicht: Einzelbilder zu GIF */
+.tabs{flex-wrap:wrap}
+#fside small{display:block;margin:4px 0}#fside input[type=text]{width:100%;min-width:0}#fWmT,#fWmP{min-width:0;width:100%}#fEst{white-space:pre-line}
+#fstage{flex:1;min-height:0;position:relative;display:flex;background:repeating-conic-gradient(#2a2d33 0 25%,#23262b 0 50%) 0 0/20px 20px;padding:8px}
+#fcv{width:100%;height:100%;object-fit:contain}
+#fph0{position:absolute;inset:0;display:grid;place-items:center;padding:20px;text-align:center;font-size:15px;opacity:.75;pointer-events:none}
+#ftl{display:flex;gap:8px;align-items:center;padding:8px;background:var(--p)}#ftl input[type=range]{flex:1}#fl3{min-width:70px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#fstrip{position:relative;display:flex;gap:8px;overflow-x:auto;padding:8px;background:var(--p);border-top:1px solid var(--b);min-height:156px;flex:none}
+.th{position:relative;flex:none;width:112px;border:2px solid var(--b);border-radius:8px;background:#1f2228;padding:4px;cursor:pointer;user-select:none}
+.th.on{border-color:var(--a);box-shadow:0 0 0 2px #4c9dff55}.th.ov{outline:2px dashed var(--a)}
+.th img{display:block;width:100%;height:68px;object-fit:contain;border-radius:4px;background:repeating-conic-gradient(#2a2d33 0 25%,#23262b 0 50%) 0 0/12px 12px}
+.th b{position:absolute;left:6px;top:6px;background:#000a;color:#fff;border-radius:4px;padding:0 5px;font-size:11px}
+.th span{display:block;margin-top:3px;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.8}
+.th .tb{display:flex;gap:2px;margin-top:3px}.th .tb button{flex:1;padding:2px 0;font-size:12px}
+#fres{display:none;margin-top:12px;padding:10px;border:1px solid var(--a);border-radius:8px;background:#1f2228}
+#fres img{display:block;width:100%;max-width:100%;height:auto;max-height:320px;object-fit:contain;border-radius:4px;background:repeating-conic-gradient(#2a2d33 0 25%,#23262b 0 50%) 0 0/16px 16px}
+#fres video{display:block;width:100%;max-height:320px;object-fit:contain;border-radius:4px;background:#000}
+#frd,#fEd{width:100%;padding:9px 12px}#frd{font-weight:700}
+@media (max-width:800px){#fasb{display:none}#fstage{flex:none;height:34vh;padding:6px}#fstrip{min-height:136px}.th{width:96px}.th img{height:52px}}
+@media (max-width:900px) and (orientation:landscape){#fstage{height:50vh}}
 #res video{max-height:120px;max-width:100%;background:#000;border-radius:4px}#vres video{display:block;width:100%;max-height:320px;object-fit:contain;border-radius:4px;background:#000}
 </style></head><body>
-<header id="top"><div class="tabs" role="tablist"><button id="tE" class="on" role="tab" aria-selected="true">🎨 GIF-Editor</button><button id="tV" role="tab" aria-selected="false">🎬 Video zu GIF</button></div><span class="lg" role="group" aria-label="Language / Sprache"><button data-l="en" lang="en">English</button><button data-l="de" lang="de">Deutsch</button><button data-l="fr" lang="fr">Français</button><button data-l="es" lang="es">Español</button><button data-l="ar" lang="ar">العربية</button><button data-l="hi" lang="hi">हिन्दी</button><button data-l="zh" lang="zh">中文</button><button data-l="bn" lang="bn">বাংলা</button><button data-l="pt" lang="pt">Português</button><button data-l="id" lang="id">Bahasa Indonesia</button></span><label class="lgs"><span aria-hidden="true">🌐</span><select id="lsel" aria-label="Language / Sprache"><option value="en" lang="en">English</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="ar" lang="ar">العربية</option><option value="hi" lang="hi">हिन्दी</option><option value="zh" lang="zh">中文</option><option value="bn" lang="bn">বাংলা</option><option value="pt" lang="pt">Português</option><option value="id" lang="id">Bahasa Indonesia</option></select></label>
+<header id="top"><div class="tabs" role="tablist"><button id="tE" class="on" role="tab" aria-selected="true">🎨 GIF-Editor</button><button id="tV" role="tab" aria-selected="false">🎬 Video zu GIF</button><button id="tF" role="tab" aria-selected="false">🖼️ Einzelbilder zu GIF</button></div><span class="lg" role="group" aria-label="Language / Sprache"><button data-l="en" lang="en">English</button><button data-l="de" lang="de">Deutsch</button><button data-l="fr" lang="fr">Français</button><button data-l="es" lang="es">Español</button><button data-l="ar" lang="ar">العربية</button><button data-l="hi" lang="hi">हिन्दी</button><button data-l="zh" lang="zh">中文</button><button data-l="bn" lang="bn">বাংলা</button><button data-l="pt" lang="pt">Português</button><button data-l="id" lang="id">Bahasa Indonesia</button></span><label class="lgs"><span aria-hidden="true">🌐</span><select id="lsel" aria-label="Language / Sprache"><option value="en" lang="en">English</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="ar" lang="ar">العربية</option><option value="hi" lang="hi">हिन्दी</option><option value="zh" lang="zh">中文</option><option value="bn" lang="bn">বাংলা</option><option value="pt" lang="pt">Português</option><option value="id" lang="id">Bahasa Indonesia</option></select></label>
 <section id="intro" aria-labelledby="introT"><h1 id="introT">Free GIF Maker &amp; Video to GIF Converter – private, in your browser</h1>
 <p>Make a GIF from any video or edit an existing GIF – right here in your browser. Cut a clip out of an MP4 or WebM video, then trim, crop, resize, speed up or reverse it, add text, images and drawings, and animate them with keyframes. Nothing is uploaded and no account is needed: your files never leave your device.</p>
 <details><summary>How it works – quick guide &amp; FAQ</summary><div class="more">
@@ -186,6 +206,34 @@ textarea.flash{box-shadow:0 0 0 3px var(--a)}
 <div id="vstage"><video id="vv" playsinline preload="auto"></video><div id="vph0">Wähle ein Video aus, um zu beginnen.</div></div>
 <div id="vtl2"><button id="vPlay">▶</button><div id="vtk"><i id="vsel"></i><b id="vph"></b></div><span id="vtime" data-nt>0:00.0 / 0:00.0</span><button id="vMute">🔊</button></div>
 <div id="vnud"><button data-n="-10">−10 s</button><button data-n="-1">−1 s</button><button data-n="-0.1">−0.1 s</button><button data-n="0.1">+0.1 s</button><button data-n="1">+1 s</button><button data-n="10">+10 s</button></div>
+</main>
+<aside id="fside" class="fw">
+<h3>Einzelbilder</h3>
+<input type="file" id="fFile" accept="image/*" multiple style="width:100%">
+<small>Mehrere Bilder auswählen oder ins Fenster ziehen (PNG, JPG, WebP, GIF, BMP). Nichts wird hochgeladen. Die Reihenfolge änderst du mit den Pfeilen oder durch Ziehen in der Leiste unten.</small>
+<div class="bar"><button id="fSort">Nach Namen sortieren</button><button id="fClear">Alle entfernen</button></div>
+<h3>Animation</h3>
+<div class="r"><label>Bilder pro Sekunde<input type="number" id="fF" min="0.1" max="50" step="any" value="10"></label><label>Ausgabebreite (px)<input type="number" id="fW" min="16" max="2048" step="1"></label></div>
+<label><input type="checkbox" id="fRev"> Rückwärts</label>
+<label><input type="checkbox" id="fPP"> Hin und zurück</label>
+<label>Bildanpassung <select id="fFit"><option value="contain">Einpassen (mit Rand)</option><option value="cover">Füllen (Rand abschneiden)</option><option value="fill">Strecken</option></select></label>
+<label>Hintergrund <select id="fBg"><option value="t">Transparent</option><option value="w">Weiß</option><option value="k">Schwarz</option></select></label>
+<small>Größe und Seitenverhältnis richten sich nach dem ersten Bild.</small>
+<h3>Ausgabe</h3>
+<label>Farbpalette (GIF) <select id="fPal"><option value="p">Pro Bild – beste Farben</option><option value="s">Gemeinsam – kleinere Datei</option></select></label>
+<label>Dithering <select id="fDi"><option value="0">Aus</option><option value="1">An – weichere Farben</option></select></label>
+<label><input type="checkbox" id="fWm" checked> Wasserzeichen hinzufügen</label>
+<small>Bitte lass das Wasserzeichen aktiviert, um meine Arbeit an diesem kostenlosen Tool zu unterstützen.</small>
+<div class="r" style="grid-template-columns:1fr 1.4fr"><input id="fWmT" type="text" value="OrcaGif" maxlength="40" title="Wasserzeichen-Text"><select id="fWmP"><option value="tl">Oben links</option><option value="tr">Oben rechts</option><option value="bl">Unten links</option><option value="br" selected>Unten rechts</option></select></div>
+<small id="fEst" data-nt></small>
+<button id="fGen" class="pri" style="width:100%;margin-top:6px" disabled>GIF erzeugen</button>
+<div id="fres"><img id="fri" alt=""><video id="frv" muted loop autoplay playsinline style="display:none"></video><div id="frs" class="vinfo" data-nt></div><div class="bar"><button id="frd" class="pri">GIF herunterladen</button><button id="fEd">Im GIF-Editor bearbeiten</button></div></div>
+</aside>
+<div id="fasb" class="fw"><div id="fasbt"></div></div>
+<main id="fmain" class="fw">
+<div id="fstage"><canvas id="fcv" width="2" height="2"></canvas><div id="fph0">Füge Bilder hinzu, um zu beginnen.</div></div>
+<div id="ftl"><button id="fPlay">▶</button><input type="range" id="fSl" min="0" max="0" value="0"><span id="fl3" data-nt>–</span></div>
+<div id="fstrip"></div>
 </main>
 <footer><span class="ft">Personal non-commercial project. No cookies. Enjoy! Contact: <a href="https://discord.com/users/474070796764184586" target="_blank" rel="noopener">Discord</a></span></footer>
 <div id="busy" hidden><div class="bx"><div id="bmsg"></div><progress id="bpg" max="1"></progress><div id="bpc"></div><button id="bcan" hidden>Abbrechen</button></div></div>
@@ -433,12 +481,42 @@ const RAW=[
 "Kann ich später weiterarbeiten? | Can I continue my work later? | Puis-je continuer mon travail plus tard ? | ¿Puedo continuar mi trabajo más tarde? | هل يمكنني متابعة عملي لاحقًا؟ | क्या मैं अपना काम बाद में जारी रख सकता हूँ? | 以后可以继续编辑吗？ | আমি কি পরে কাজ চালিয়ে যেতে পারব? | Posso continuar meu trabalho depois? | Bisakah saya melanjutkan pekerjaan nanti?",
 "Ja. Drücke „Speichern“, um dein Projekt in diesem Browser zu behalten, oder „Projektdatei ↓“, um es als Datei zu sichern, die du mit „Projektdatei ↑“ wieder öffnen kannst. | Yes. Press “Save” to keep your project in this browser, or “Project file ↓” to save it as a file that you can open again with “Project file ↑”. | Oui. Appuyez sur « Enregistrer » pour garder votre projet dans ce navigateur, ou sur « Fichier projet ↓ » pour l’enregistrer dans un fichier que vous rouvrirez avec « Fichier projet ↑ ». | Sí. Pulsa «Guardar» para conservar tu proyecto en este navegador, o «Archivo de proyecto ↓» para guardarlo como archivo que podrás volver a abrir con «Archivo de proyecto ↑». | نعم. اضغط «حفظ» للاحتفاظ بمشروعك داخل هذا المتصفح، أو «ملف المشروع ↓» لحفظه كملف يمكنك فتحه مجددًا عبر «ملف المشروع ↑». | हाँ। अपना प्रोजेक्ट इसी ब्राउज़र में रखने के लिए “सहेजें” दबाएँ, या फ़ाइल के रूप में सहेजने के लिए “प्रोजेक्ट फ़ाइल ↓” दबाएँ; उसे “प्रोजेक्ट फ़ाइल ↑” से फिर खोला जा सकता है। | 可以。点击“保存”把项目留在此浏览器中，或点击“项目文件 ↓”保存为文件，之后用“项目文件 ↑”重新打开。 | হ্যাঁ। প্রজেক্টটি এই ব্রাউজারে রাখতে “সংরক্ষণ” চাপুন, অথবা ফাইল হিসেবে সংরক্ষণ করতে “প্রজেক্ট ফাইল ↓” চাপুন; পরে “প্রজেক্ট ফাইল ↑” দিয়ে আবার খুলতে পারবেন। | Sim. Clique em “Salvar” para manter o projeto neste navegador, ou em “Arquivo de projeto ↓” para salvá-lo como arquivo e reabri-lo depois com “Arquivo de projeto ↑”. | Bisa. Tekan “Simpan” untuk menyimpan proyek di browser ini, atau “File proyek ↓” untuk menyimpannya sebagai file yang bisa dibuka lagi dengan “File proyek ↑”.",
 ];
+RAW.push(
+"🖼️ Einzelbilder zu GIF | 🖼️ Images to GIF | 🖼️ Images en GIF | 🖼️ Imágenes a GIF | 🖼️ صور إلى GIF | 🖼️ इमेज से GIF | 🖼️ 图片转 GIF | 🖼️ ছবি থেকে GIF | 🖼️ Imagens para GIF | 🖼️ Gambar ke GIF",
+"Einzelbilder | Still images | Images fixes | Imágenes fijas | الصور الثابتة | स्थिर इमेज | 静态图片 | স্থির ছবি | Imagens estáticas | Gambar diam",
+"Mehrere Bilder auswählen oder ins Fenster ziehen (PNG, JPG, WebP, GIF, BMP). Nichts wird hochgeladen. Die Reihenfolge änderst du mit den Pfeilen oder durch Ziehen in der Leiste unten. | Select several images or drag them into the window (PNG, JPG, WebP, GIF, BMP). Nothing is uploaded. Change the order with the arrows or by dragging in the strip below. | Sélectionnez plusieurs images ou glissez-les dans la fenêtre (PNG, JPG, WebP, GIF, BMP). Rien n’est envoyé. Changez l’ordre avec les flèches ou en faisant glisser dans la bande ci-dessous. | Selecciona varias imágenes o arrástralas a la ventana (PNG, JPG, WebP, GIF, BMP). No se sube nada. Cambia el orden con las flechas o arrastrando en la tira de abajo. | اختر عدة صور أو اسحبها إلى النافذة (PNG وJPG وWebP وGIF وBMP). لا يتم رفع أي شيء. غيّر الترتيب بالأسهم أو بالسحب في الشريط أدناه. | कई इमेज चुनें या उन्हें विंडो में खींचकर छोड़ें (PNG, JPG, WebP, GIF, BMP)। कुछ भी अपलोड नहीं होता। क्रम बदलने के लिए तीरों का उपयोग करें या नीचे की पट्टी में खींचें। | 选择多张图片，或将它们拖入窗口（PNG、JPG、WebP、GIF、BMP）。不会上传任何内容。可用箭头或在下方的图片条中拖动来调整顺序。 | একাধিক ছবি বেছে নিন বা উইন্ডোতে টেনে আনুন (PNG, JPG, WebP, GIF, BMP)। কিছুই আপলোড হয় না। ক্রম বদলাতে তীর ব্যবহার করুন বা নিচের স্ট্রিপে টেনে আনুন। | Selecione várias imagens ou arraste-as para a janela (PNG, JPG, WebP, GIF, BMP). Nada é enviado. Mude a ordem com as setas ou arrastando na faixa abaixo. | Pilih beberapa gambar atau seret ke jendela (PNG, JPG, WebP, GIF, BMP). Tidak ada yang diunggah. Ubah urutan dengan panah atau dengan menyeret di strip di bawah.",
+"Nach Namen sortieren | Sort by name | Trier par nom | Ordenar por nombre | ترتيب حسب الاسم | नाम के अनुसार क्रमबद्ध करें | 按名称排序 | নাম অনুযায়ী সাজান | Ordenar por nome | Urutkan menurut nama",
+"Alle entfernen | Remove all | Tout supprimer | Quitar todas | إزالة الكل | सभी हटाएँ | 全部移除 | সব সরান | Remover todas | Hapus semua",
+"Bilder pro Sekunde | Frames per second | Images par seconde | Fotogramas por segundo | إطارات في الثانية | प्रति सेकंड फ़्रेम | 每秒帧数 | প্রতি সেকেন্ডে ফ্রেম | Quadros por segundo | Bingkai per detik",
+"Hin und zurück | Back and forth | Aller-retour | Ida y vuelta | ذهاب وإياب | आगे और पीछे | 往返播放 | সামনে-পিছনে | Ida e volta | Bolak-balik",
+"Bildanpassung | Fit images | Ajustement des images | Ajuste de las imágenes | ملاءمة الصور | इमेज फ़िट | 图片适应方式 | ছবির মাপ | Ajuste das imagens | Penyesuaian gambar",
+"Einpassen (mit Rand) | Fit inside (with margins) | Ajuster (avec marges) | Ajustar (con márgenes) | احتواء (مع هوامش) | अंदर फ़िट करें (किनारों सहित) | 完整显示（留边） | ভিতরে মানানো (কিনারা সহ) | Ajustar (com margens) | Muat di dalam (dengan tepi)",
+"Füllen (Rand abschneiden) | Fill (crop edges) | Remplir (rogner les bords) | Rellenar (recortar bordes) | ملء (قص الحواف) | भरें (किनारे काटें) | 填满（裁掉边缘） | ভরাট করুন (কিনারা কাটা) | Preencher (cortar bordas) | Isi penuh (potong tepi)",
+"Strecken | Stretch | Étirer | Estirar | تمديد | खींचें | 拉伸 | টানুন | Esticar | Regangkan",
+"Hintergrund | Background | Arrière-plan | Fondo | الخلفية | पृष्ठभूमि | 背景 | ব্যাকগ্রাউন্ড | Fundo | Latar belakang",
+"Transparent | Transparent | Transparent | Transparente | شفاف | पारदर्शी | 透明 | স্বচ্ছ | Transparente | Transparan",
+"Weiß | White | Blanc | Blanco | أبيض | सफ़ेद | 白色 | সাদা | Branco | Putih",
+"Schwarz | Black | Noir | Negro | أسود | काला | 黑色 | কালো | Preto | Hitam",
+"Größe und Seitenverhältnis richten sich nach dem ersten Bild. | Size and aspect ratio follow the first image. | La taille et le format suivent la première image. | El tamaño y la proporción siguen la primera imagen. | الحجم ونسبة العرض إلى الارتفاع تتبع الصورة الأولى. | आकार और अनुपात पहली इमेज के अनुसार होते हैं। | 尺寸和宽高比以第一张图片为准。 | আকার ও অনুপাত প্রথম ছবি অনুসারে হয়। | O tamanho e a proporção seguem a primeira imagem. | Ukuran dan rasio mengikuti gambar pertama.",
+"Farbpalette (GIF) | Colour palette (GIF) | Palette de couleurs (GIF) | Paleta de colores (GIF) | لوحة الألوان (GIF) | रंग पैलेट (GIF) | 调色板（GIF） | রঙের প্যালেট (GIF) | Paleta de cores (GIF) | Palet warna (GIF)",
+"Pro Bild – beste Farben | Per image – best colours | Par image – meilleures couleurs | Por imagen: mejores colores | لكل صورة – أفضل الألوان | प्रति इमेज – बेहतरीन रंग | 每张单独 – 色彩最佳 | প্রতি ছবিতে – সেরা রঙ | Por imagem – melhores cores | Per gambar – warna terbaik",
+"Gemeinsam – kleinere Datei | Shared – smaller file | Commune – fichier plus petit | Compartida: archivo más pequeño | مشتركة – ملف أصغر | साझा – छोटी फ़ाइल | 共用 – 文件更小 | যৌথ – ছোট ফাইল | Compartilhada – arquivo menor | Bersama – file lebih kecil",
+"Füge Bilder hinzu, um zu beginnen. | Add images to get started. | Ajoutez des images pour commencer. | Añade imágenes para empezar. | أضف صورًا للبدء. | शुरू करने के लिए इमेज जोड़ें। | 添加图片即可开始。 | শুরু করতে ছবি যোগ করুন। | Adicione imagens para começar. | Tambahkan gambar untuk memulai.",
+"Bilder werden geladen… | Loading images… | Chargement des images… | Cargando imágenes… | جارٍ تحميل الصور… | इमेज लोड हो रही हैं… | 正在读取图片… | ছবি পড়া হচ্ছে… | Carregando imagens… | Membaca gambar…",
+"Diese Datei ist kein lesbares Bild: | This file is not a readable image: | Ce fichier n’est pas une image lisible : | Este archivo no es una imagen legible: | هذا الملف ليس صورة قابلة للقراءة: | यह फ़ाइल पढ़ने योग्य इमेज नहीं है: | 此文件不是可读取的图片： | এই ফাইলটি পড়ার মতো ছবি নয়: | Este arquivo não é uma imagem legível: | Berkas ini bukan gambar yang dapat dibaca:",
+"Maximal 1000 Bilder. | Maximum 1000 images. | 1000 images maximum. | Máximo 1000 imágenes. | الحد الأقصى 1000 صورة. | अधिकतम 1000 इमेज। | 最多 1000 张图片。 | সর্বোচ্চ 1000টি ছবি। | Máximo de 1000 imagens. | Maksimal 1000 gambar.",
+"Nach links | Move left | Vers la gauche | Mover a la izquierda | نقل لليسار | बाएँ ले जाएँ | 左移 | বামে সরান | Mover para a esquerda | Geser ke kiri",
+"Nach rechts | Move right | Vers la droite | Mover a la derecha | نقل لليمين | दाएँ ले जाएँ | 右移 | ডানে সরান | Mover para a direita | Geser ke kanan",
+"Bild entfernen | Remove image | Supprimer l’image | Quitar imagen | إزالة الصورة | इमेज हटाएँ | 移除图片 | ছবি সরান | Remover imagem | Hapus gambar"
+);
+RAW.push("Sehr hoch | Very high | Très haute | Muy alta | عالية جدًا | बहुत उच्च | 极高 | অতি উচ্চ | Muito alta | Sangat tinggi");
 const LK=Object.create(null);
 {const R=RAW.map(s=>s.split(' | '));for(let c=0;c<LN.length;c++)R.forEach(r=>{const s=r[c];if(s&&!(s in LK))LK[s]=r})}
 const T=s=>{const k=s.trim(),r=LK[k],v=r&&r[LI[lang]];return v?s.replace(k,()=>v):s};
+const TKS=new WeakMap();
 function tr(root){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),L=[],i=LI[lang];let n;while(n=w.nextNode())L.push(n);
- for(const n of L){if(n.parentNode.closest('script,style,textarea,[data-nt]'))continue;const m=n.data.match(/^(\s*)([\s\S]*?)(\s*)$/),r=m[2]&&LK[m[2]];if(r&&r[i])n.data=m[1]+r[i]+m[3]}
- root.querySelectorAll('[placeholder],[title],[alt]').forEach(e=>{for(const a of['placeholder','title','alt']){const v=e.getAttribute(a),r=v&&LK[v];if(r&&r[i])e.setAttribute(a,r[i])}})}
+ for(const n of L){if(n.parentNode.closest('script,style,textarea,[data-nt]'))continue;const m=n.data.match(/^(\s*)([\s\S]*?)(\s*)$/),s=TKS.get(n),k=s&&s.v===n.data?s.k:m[2],r=k&&LK[k];if(r&&r[i]){n.data=m[1]+r[i]+m[3];TKS.set(n,{k,v:n.data})}}
+ root.querySelectorAll('[placeholder],[title],[alt]').forEach(e=>{for(const a of['placeholder','title','alt']){const v=e.getAttribute(a),s=e.__tk&&e.__tk[a],k=s&&s.v===v?s.k:v,r=k&&LK[k];if(r&&r[i]){e.setAttribute(a,r[i]);(e.__tk=e.__tk||{})[a]={k,v:r[i]}}}})}
 function updOfps(){const e=$('#ofps');if(!S||S.frames.length<2){e.textContent='';return}const ds=S.frames.map(f=>f.delay),v=S.frames.length*1000/ds.reduce((a,b)=>a+b,0);
  let t=String(Math.round(v*10)/10);if(['de','fr','es','pt','id'].includes(lang))t=t.replace('.',',');e.textContent=`${T('Original hat')} ${Math.min(...ds)!=Math.max(...ds)?'≈ ':''}${t} FPS`}
 /* SEO: Titel + Meta-Beschreibung je Sprache (de | en | fr | es | ar | hi | zh | bn | pt | id) */
@@ -540,7 +618,7 @@ function afterLoad(){cur=0;sel=null;$('#sl').max=S.frames.length-1;$('#sl').valu
 async function openFile(f){busy(T('Datei wird gelesen…'));try{await paint();const b=await f.arrayBuffer();await openSrc(b,mimeOf(f),f.name)}catch(e){alert(T('Konnte Datei nicht laden: ')+e.message)}finally{busyOff()}}
 $('#fSrc').onchange=e=>{const f=e.target.files[0];if(f)openFile(f)};
 $('#bUrl').onclick=async()=>{try{busy(T('Lade von URL…'));const r=await fetch($('#url').value);const b=await r.arrayBuffer();await openSrc(b,(r.headers.get('content-type')||'image/gif').split(';')[0],'url-gif')}catch(e){busyOff();alert(T('URL konnte nicht geladen werden (CORS?). Bitte GIF herunterladen und als Datei öffnen.'))}};
-addEventListener('dragover',e=>e.preventDefault());addEventListener('drop',e=>{e.preventDefault();const f=e.dataTransfer.files[0];if(f){if(VIEW=='v')vLoad(f);else openFile(f)}});
+addEventListener('dragover',e=>e.preventDefault());addEventListener('drop',e=>{e.preventDefault();const fl=[...e.dataTransfer.files];if(VIEW=='f'){if(fl.length&&FS.dr==null)fAdd(fl);return}const f=fl[0];if(f){if(VIEW=='v')vLoad(f);else openFile(f)}});
 
 /* ---------- Rendering ---------- */
 const EZ={lin:t=>t,in:t=>t*t,out:t=>t*(2-t),inout:t=>t*t*(3-2*t)},KP=['x','y','s','r','o'];
@@ -818,14 +896,16 @@ function mkSB(A,B,Th){
 mkSB($('aside'),$('#asb'),$('#asbt'));
 {const lg=$('#logo').cloneNode();lg.removeAttribute('id');lg.className='logo2';$('#vside').prepend(lg)}
 mkSB($('#vside'),$('#vasb'),$('#vasbt'));
+{const lg=$('#logo').cloneNode();lg.removeAttribute('id');lg.className='logo2';$('#fside').prepend(lg)}
+mkSB($('#fside'),$('#fasb'),$('#fasbt'));
 
 /* ---------- Ansichten (Tabs) ---------- */
 let VIEW='e';
-function setView(w){VIEW=w;document.body.classList.toggle('v',w=='v');
- for(const[id,k]of[['tE','e'],['tV','v']]){const b=$('#'+id);b.classList.toggle('on',k==w);b.setAttribute('aria-selected',k==w)}
- if(w=='v'){if(playing)play();vUpd()}else vPause();
+function setView(w){VIEW=w;document.body.classList.toggle('v',w=='v');document.body.classList.toggle('f',w=='f');
+ for(const[id,k]of[['tE','e'],['tV','v'],['tF','f']]){const b=$('#'+id);b.classList.toggle('on',k==w);b.setAttribute('aria-selected',k==w)}
+ if(w!='e'&&playing)play();if(w=='v')vUpd();else vPause();if(w=='f')fUpd();else fStop();
  dispatchEvent(new Event('resize'))}
-$('#tE').onclick=()=>setView('e');$('#tV').onclick=()=>setView('v');$('#lsel').onchange=e=>setLang(e.target.value);
+$('#tE').onclick=()=>setView('e');$('#tV').onclick=()=>setView('v');$('#tF').onclick=()=>setView('f');$('#lsel').onchange=e=>setLang(e.target.value);
 
 /* ---------- Video zu GIF ---------- */
 const V={fps:0,fname:'',wm:null,url:null,rurl:null,dur:0,vw:0,vh:0,t0:0,t1:10,fr:null,hist:null,W:0,H:0,cs:7,blob:null,blobWm:false,dz:false,name:'clip',gname:'clip',run:false,pv:false};
@@ -990,9 +1070,9 @@ addEventListener('keydown',e=>{if(VIEW!='v'||!V.dur||e.ctrlKey||e.metaKey||e.alt
 addEventListener('resize',()=>{if(S&&VIEW=='e')draw()});
 /* ---------- Ausgabeformate (GIF · WebP · WebM), WebP-Import, Text per Doppelklick ---------- */
 var OF={fmt:'gif',q:'m'},CAP={webp:false,webm:false},lastF='gif';
-try{const s=JSON.parse(localStorage.getItem('of')||'{}');if(['gif','webp','webm'].includes(s.fmt))OF.fmt=s.fmt;if(['h','m','l'].includes(s.q))OF.q=s.q}catch(e){}
+try{const s=JSON.parse(localStorage.getItem('of')||'{}');if(['gif','webp','webm'].includes(s.fmt))OF.fmt=s.fmt;if(['x','h','m','l'].includes(s.q))OF.q=s.q}catch(e){}
 const fmtSave=()=>{try{localStorage.setItem('of',JSON.stringify(OF))}catch(e){}},
- QW={h:.92,m:.8,l:.6},QB={h:.25,m:.12,l:.06},sleep=ms=>new Promise(r=>setTimeout(r,Math.max(0,ms))),
+ QW={x:1,h:.92,m:.8,l:.6},QB={x:1.5,h:.25,m:.12,l:.06},sleep=ms=>new Promise(r=>setTimeout(r,Math.max(0,ms))),
  EXT={gif:['gif','image/gif','GIF'],webp:['webp','image/webp','WebP'],webm:['webm','video/webm','WebM']},
  toBlobP=(c,t,q)=>new Promise((r,j)=>c.toBlob(b=>b?r(b):j(Error('toBlob')),t,q)),
  wMime=()=>{try{return typeof MediaRecorder=='function'&&HTMLCanvasElement.prototype.captureStream?(['video/webm;codecs=vp9','video/webm;codecs=vp8','video/webm'].find(t=>MediaRecorder.isTypeSupported(t))||''):''}catch(e){return''}},
@@ -1055,7 +1135,7 @@ async function fixWebm(blob,ms){try{const o=patchWebm(new Uint8Array(await blob.
 async function recWebm(c,n,drawAt,durAt,qk,prog,chk){
  const mt=wMime();if(!mt)throw Error(T('Dein Browser kann dieses Format nicht erzeugen. Nutze aktuelles Chrome, Edge oder Firefox.'));
  let tot=0;for(let j=0;j<n;j++)tot+=durAt(j);
- const bps=Math.round(Math.max(2e5,Math.min(2.5e7,c.width*c.height*(n*1000/Math.max(1,tot))*QB[qk]))),st=capStream(c),rec=new MediaRecorder(st,{mimeType:mt,videoBitsPerSecond:bps}),ch=[];
+ const bps=Math.round(Math.max(2e5,Math.min(6e7,c.width*c.height*(n*1000/Math.max(1,tot))*QB[qk]))),st=capStream(c),rec=new MediaRecorder(st,{mimeType:mt,videoBitsPerSecond:bps}),ch=[];
  rec.ondataavailable=e=>{if(e.data&&e.data.size)ch.push(e.data)};
  const done=new Promise((res,rej)=>{rec.onstop=()=>res();rec.onerror=e=>rej((e&&e.error)||Error('WebM'))});
  try{await drawAt(0);st.__rf();rec.start(500);const t0=performance.now();let acc=0;
@@ -1092,7 +1172,7 @@ function webmMux(fr,w,h,codec,totMs,fps){
  return new Blob([hdr,Uint8Array.from(ebId(0x18538067)),Uint8Array.from(ebSz(size)),...parts],{type:'video/webm'})}
 async function wcWebm(c,n,drawAt,durAt,qk,prog,chk){
  let tot=0,same=true;for(let j=0;j<n;j++){const d=durAt(j);tot+=d;if(Math.abs(d-durAt(0))>.01)same=false}
- const w=c.width,h=c.height,fps=n*1000/Math.max(1,tot),bps=Math.round(Math.max(2e5,Math.min(2.5e7,w*h*fps*QB[qk])));
+ const w=c.width,h=c.height,fps=n*1000/Math.max(1,tot),bps=Math.round(Math.max(2e5,Math.min(6e7,w*h*fps*QB[qk])));
  let cfg=null,cid='';
  for(const[cd,id]of[['vp09.00.41.08','V_VP9'],['vp09.00.51.08','V_VP9'],['vp09.00.61.08','V_VP9'],['vp8','V_VP8']]){
   const t={codec:cd,width:w,height:h,bitrate:bps,framerate:Math.max(1,fps),latencyMode:'quality'};
@@ -1148,7 +1228,7 @@ async function exportAlt(fm){
 async function vMake(p,t0,fm,wm){
  const v=vEl(),isW=fm=='webp',c=document.createElement('canvas');c.width=p.w;c.height=p.h;const x=c.getContext('2d');x.imageSmoothingEnabled=true;x.imageSmoothingQuality='high';
  if(wm){try{await document.fonts.load('bold 20px OrcaWM')}catch(e){}}
- const mt=isW?'image/webp':'image/jpeg',qv=isW?QW[OF.q]:.92,fr=[],fps2=Math.max(1,Math.min(50,+$('#vF').value||15)),stp=isW?p.cs/100:1/fps2,n=isW?p.n:Math.max(1,Math.round((V.t1-t0)/stp)),msg=T('Video wird in Bilder umgewandelt…');
+ const mt=isW?'image/webp':'image/jpeg',qv=isW?QW[OF.q]:(OF.q=='x'?1:.92),fr=[],fps2=Math.max(1,Math.min(50,+$('#vF').value||15)),stp=isW?p.cs/100:1/fps2,n=isW?p.n:Math.max(1,Math.round((V.t1-t0)/stp)),msg=T('Video wird in Bilder umgewandelt…');
  const grab=()=>{x.drawImage(v,0,0,p.w,p.h);if(wm)wmDraw(x,p.w,p.h,wm);return toBlobP(c,mt,qv)};
  await vCap(v,t0,n,stp,grab,fr,k=>{if(k%2==0||k>=n)busy(msg,k/n*(isW?1:.5),`${k}/${n} ${T('Bilder')} · ${T('Tab im Vordergrund lassen')}`,!vAbort)});
  vChk();
@@ -1165,7 +1245,7 @@ const FMTS=[['gif','GIF'],['webp','WebP'],['webm','WebM']],
  FH={gif:'Läuft überall, aber die Datei wird größer.',webp:'Viel kleiner als GIF, mit schöneren Farben und echter Transparenz. Aktuelle Browser zeigen es an, manche ältere Programme nicht.',webm:'Kleinste Datei und flüssig – aber ein Video, kein Bild: ohne Transparenz, und das Erzeugen dauert länger als der Clip.'},
  fmtEff=()=>(OF.fmt=='webp'&&!CAP.webp)||(OF.fmt=='webm'&&!CAP.webm)?'gif':OF.fmt;
 function mkFmt(btn,k){const d=document.createElement('div');d.className='fmtbox';d.dataset.k=k;
- d.innerHTML=`<div class="fl">Dateiformat</div><div class="sg" role="radiogroup">${FMTS.map(([v,t])=>`<button type="button" role="radio" data-f="${v}">${t}</button>`).join('')}</div><small class="fh" data-nt></small><label class="fq">Qualität <select class="fqs"><option value="h">Hoch</option><option value="m">Mittel</option><option value="l">Niedrig</option></select></label>`;
+ d.innerHTML=`<div class="fl">Dateiformat</div><div class="sg" role="radiogroup">${FMTS.map(([v,t])=>`<button type="button" role="radio" data-f="${v}">${t}</button>`).join('')}</div><small class="fh" data-nt></small><label class="fq">Qualität <select class="fqs"><option value="x">Sehr hoch</option><option value="h">Hoch</option><option value="m">Mittel</option><option value="l">Niedrig</option></select></label>`;
  d.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{OF.fmt=b.dataset.f;fmtSave();fmtUI()});
  d.querySelector('.fqs').onchange=e=>{OF.q=e.target.value;fmtSave();fmtUI()};
  btn.before(d)}
@@ -1173,9 +1253,9 @@ function fmtUI(){const f=fmtEff(),isG=f=='gif';
  document.querySelectorAll('.fmtbox').forEach(d=>{
   d.querySelectorAll('[data-f]').forEach(b=>{const v=b.dataset.f,ok=v=='gif'||CAP[v];b.classList.toggle('on',v==f);b.setAttribute('aria-checked',v==f);b.disabled=!ok;b.title=ok?'':T('Dein Browser kann dieses Format nicht erzeugen. Nutze aktuelles Chrome, Edge oder Firefox.')});
   d.querySelector('.fh').textContent=T(FH[f]);d.querySelector('.fqs').value=OF.q;d.querySelector('.fq').style.display=isG?'none':''});
- const lab=T(f=='gif'?'GIF erzeugen':f=='webp'?'WebP erzeugen':'WebM erzeugen');$('#bGen').textContent=lab;$('#vGen').textContent=lab;
- [$('#di'),$('#vDi')].forEach(s=>{const l=s&&s.closest('label');if(l)l.style.display=isG?'':'none'});
- const tl=$('#tr').closest('label');if(tl)tl.style.display=f=='webm'?'none':''}
+ const lab=T(f=='gif'?'GIF erzeugen':f=='webp'?'WebP erzeugen':'WebM erzeugen');$('#bGen').textContent=lab;$('#vGen').textContent=lab;$('#fGen').textContent=lab;
+ [$('#di'),$('#vDi'),$('#fDi'),$('#fPal')].forEach(s=>{const l=s&&s.closest('label');if(l)l.style.display=isG?'':'none'});
+ const tl=$('#tr').closest('label');if(tl)tl.style.display=f=='webm'?'none':'';fUpd(true)}
 mkFmt($('#bGen'),'e');mkFmt($('#vGen'),'v');
 /* Doppelklick auf Text im Bild (oder in der Ebenenliste) öffnet das Textfeld */
 function editText(l){if(!l||l.type!='text'||!S)return;sel=l;lyList();panel();draw();const t=document.querySelector('#props [data-k="text"]');if(t){t.scrollIntoView({block:'center'});t.focus();t.select();t.classList.add('flash');setTimeout(()=>t.classList.remove('flash'),1000)}}
@@ -1188,7 +1268,149 @@ function updSInfo(){const e=$('#sinfo');if(!e)return;if(!S){e.textContent='';ret
  const n=S.frames.length,tot=S.frames.reduce((a,f)=>a+f.delay,0),fps=n>1&&tot>0?n*1000/tot:0;
  e.textContent=`${S.src&&S.src.name?S.src.name+'\n':''}${T('Original:')} \u2066${S.W}×${S.H}\u2069${fps?` · \u2066${fpsT(fps)} FPS\u2069`:''} · \u2066${fmtT(tot/1000)}\u2069 · ${n} ${T('Bilder')}`}
 {const _uo=updOfps;updOfps=()=>{_uo();updSInfo()}}
-if(WM_LOCK)['#wmOn','#vWm','#wmText','#vWmT'].forEach(s=>{$(s).disabled=true});
+/* ---------- Einzelbilder zu GIF / WebP / WebM ---------- */
+var FS={items:[],cur:0,run:false,tm:0,dr:null,blob:null,fmt:'gif',url:null,gname:'animation',dim:[0,0,0]};
+const F_MAX=1000,F_PX=1.2e8,
+ fNat=(a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true,sensitivity:'base'}),
+ fFps=()=>{const v=+$('#fF').value;return Math.max(.1,Math.min(50,v>0?v:10))},
+ fBgEff=fm=>{const b=$('#fBg').value;return b=='t'&&(fm||fmtEff())=='webm'?'w':b},
+ fWmN=()=>{const m=wmN({on:$('#fWm').checked,text:$('#fWmT').value,pos:$('#fWmP').value});return m.on&&m.text?m:null},
+ fFmtB=b=>b>1048576?(b/1048576).toFixed(1)+' MB':(b/1024).toFixed(0)+' KB';
+/* Ausgabegröße: Breite aus dem Feld, Höhe nach dem ersten Bild */
+function fDims(){const it=FS.items[0];if(!it)return{w:0,h:0};let w=Math.max(16,Math.min(2048,Math.round(+$('#fW').value)||Math.min(it.w,800))),h=Math.max(1,Math.round(w*it.h/it.w));
+ if(h>4096){w=Math.max(16,Math.floor(w*4096/h));h=Math.max(1,Math.round(w*it.h/it.w))}return{w,h}}
+/* Bildfolge: Rückwärts und Hin-und-zurück */
+function fSeq(){const n=FS.items.length;let a=[...Array(n).keys()];if($('#fRev').checked)a.reverse();if($('#fPP').checked&&n>2)a=a.concat(a.slice(1,-1).reverse());return a}
+function fDraw(x,it,w,h,bg){x.save();x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,w,h);if(bg!='t'){x.fillStyle=bg=='w'?'#fff':'#000';x.fillRect(0,0,w,h)}
+ const m=$('#fFit').value;let dw=w,dh=h,dx=0,dy=0;if(m!='fill'){const k=m=='cover'?Math.max(w/it.w,h/it.h):Math.min(w/it.w,h/it.h);dw=it.w*k;dh=it.h*k;dx=(w-dw)/2;dy=(h-dh)/2}
+ x.imageSmoothingEnabled=true;x.imageSmoothingQuality='high';x.drawImage(it.cv,dx,dy,dw,dh);x.restore()}
+/* Bild lesen und auf eine sichere Größe verkleinern (Speicher), dazu eine kleine Vorschau */
+async function fLoad(f,side){
+ let s;try{s=await createImageBitmap(f)}catch(e){s=await new Promise((ok,no)=>{const im=new Image(),u=URL.createObjectURL(f);im.onload=()=>{URL.revokeObjectURL(u);ok(im)};im.onerror=()=>{URL.revokeObjectURL(u);no(Error('img'))};im.src=u})}
+ const sw=s.width||s.naturalWidth,sh=s.height||s.naturalHeight;if(!sw||!sh)throw Error('img');
+ const k=Math.min(1,side/Math.max(sw,sh)),w=Math.max(1,Math.round(sw*k)),h=Math.max(1,Math.round(sh*k)),c=document.createElement('canvas');c.width=w;c.height=h;
+ const x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(s,0,0,w,h);if(s.close)s.close();
+ const tk=Math.min(1,150/Math.max(w,h)),t=document.createElement('canvas');t.width=Math.max(1,Math.round(w*tk));t.height=Math.max(1,Math.round(h*tk));t.getContext('2d').drawImage(c,0,0,t.width,t.height);
+ return{name:f.name,cv:c,w,h,th:t.toDataURL('image/png')}}
+async function fAdd(files){
+ if(FS.run)return;
+ let L=[...files].filter(f=>/^image\//.test(f.type)||/\.(png|jpe?g|gif|webp|bmp|avif|svg)$/i.test(f.name));if(!L.length)return;L.sort(fNat);
+ if(FS.items.length+L.length>F_MAX){alert(T('Maximal 1000 Bilder.'));L=L.slice(0,Math.max(0,F_MAX-FS.items.length))}
+ if(!L.length)return;
+ const first=!FS.items.length,msg=T('Bilder werden geladen…'),bad=[],side=Math.round(Math.max(256,Math.min(2048,Math.sqrt(F_PX/(FS.items.length+L.length)))));
+ fStop();busy(msg,0,'',false);await paint();
+ for(let i=0;i<L.length;i++){try{FS.items.push(await fLoad(L[i],side))}catch(e){bad.push(L[i].name)}busy(msg,(i+1)/L.length,'',false);if(i%2==1)await tick()}
+ busyOff();
+ if(first&&FS.items.length){FS.cur=0;$('#fW').value=Math.min(FS.items[0].w,800)}
+ if(bad.length)alert(T('Diese Datei ist kein lesbares Bild:')+' '+bad.slice(0,5).join(', ')+(bad.length>5?' …':''));
+ fUpd('list')}
+function fList(){const tl=T('Nach links'),tr2=T('Nach rechts'),tx=T('Bild entfernen');
+ $('#fstrip').innerHTML=FS.items.map((it,i)=>`<div class="th${i==FS.cur?' on':''}" data-i="${i}" draggable="true"><img src="${it.th}" alt="" draggable="false"><b>${i+1}</b><span data-nt>${esc(it.name)}</span><div class="tb"><button type="button" data-a="l" title="${tl}">◀</button><button type="button" data-a="x" title="${tx}">✕</button><button type="button" data-a="r" title="${tr2}">▶</button></div></div>`).join('')}
+function fPrev(){const c=$('#fcv'),it=FS.items[FS.cur];if(!it)return;const d=fDims(),pw=Math.min(d.w,720),ph=Math.max(1,Math.round(pw*d.h/d.w));if(c.width!=pw||c.height!=ph){c.width=pw;c.height=ph}
+ const x=c.getContext('2d'),wm=fWmN();fDraw(x,it,pw,ph,fBgEff());if(wm)wmDraw(x,pw,ph,wm)}
+function fShow(i){const n=FS.items.length;if(!n)return;FS.cur=Math.max(0,Math.min(n-1,i));fPrev();
+ const st=$('#fstrip');[...st.children].forEach((e,k)=>e.classList.toggle('on',k==FS.cur));
+ $('#fSl').value=FS.cur;$('#fl3').textContent=`${FS.cur+1} / ${n}`;
+ const el=st.children[FS.cur];if(el){const l=el.offsetLeft,r=l+el.offsetWidth;if(l<st.scrollLeft)st.scrollLeft=l-8;else if(r>st.scrollLeft+st.clientWidth)st.scrollLeft=r-st.clientWidth+8}}
+function fUpd(m){if(typeof FS=='undefined'||!FS||!$('#fcv'))return;const n=FS.items.length;if(FS.cur>=n)FS.cur=Math.max(0,n-1);
+ $('#fSl').max=Math.max(0,n-1);$('#fph0').style.display=n?'none':'';$('#fcv').style.visibility=n?'visible':'hidden';
+ if(m)fList();if(m=='list'&&!FS.run)$('#fres').style.display='none';
+ const e=$('#fEst'),g=$('#fGen');
+ if(!n){e.textContent='';g.disabled=true;$('#fl3').textContent='–';$('#fSl').value=0;return}
+ const sq=fSeq(),d=fDims(),fps=fFps(),len=sq.length/fps;
+ e.textContent=`${sq.length} ${T('Bilder')} · \u2066${d.w}×${d.h} px\u2069 · \u2066${+fps.toFixed(2)} FPS\u2069 · ${T('Länge:')} \u2066${fmtT(len,len<10?2:1)}\u2069`;
+ g.disabled=FS.run;fShow(FS.cur)}
+function fSet(){const was=!!FS.tm;fStop();fUpd();if(was)fPlay()}
+function fStop(){clearTimeout(FS.tm);FS.tm=0;const b=$('#fPlay');if(b)b.textContent='▶'}
+function fPlay(){if(FS.tm){fStop();return}if(FS.items.length<2)return;$('#fPlay').textContent='⏸';
+ const sq=fSeq();let k=Math.max(0,sq.indexOf(FS.cur));const dl=()=>Math.max(20,1000/fFps()),step=()=>{k=(k+1)%sq.length;fShow(sq[k]);FS.tm=setTimeout(step,dl())};FS.tm=setTimeout(step,dl())}
+function fOp(a,i){const L=FS.items,c=L[FS.cur];
+ if(a=='x'){L.splice(i,1)}else if(a=='l'&&i>0){const t=L[i-1];L[i-1]=L[i];L[i]=t}else if(a=='r'&&i<L.length-1){const t=L[i+1];L[i+1]=L[i];L[i]=t}
+ let k=L.indexOf(c);if(k<0)k=Math.min(i,L.length-1);FS.cur=Math.max(0,k);fStop();fUpd('list')}
+function fMove(a,b){const L=FS.items,c=L[FS.cur],it=L.splice(a,1)[0];L.splice(b,0,it);FS.cur=Math.max(0,L.indexOf(c));fStop();fUpd('list')}
+/* GIF schreiben: pro Bild eigene Palette (beste Farben) oder gemeinsame Palette mit Änderungs-Rechtecken (kleiner); Transparenz mit Index 0 */
+async function fGif(c,x,draw,seq,cs,tr,shared,dz){
+ const w=c.width,h=c.height,n=seq.length,delta=!tr&&shared,off=tr||delta?1:0,u2=v=>[v&255,v>>8&255],msg=T('GIF wird kodiert…'),
+  getA=j=>{draw(j);return x.getImageData(0,0,w,h).data},
+  hst=(hs,a,st)=>{for(let i=0;i<a.length;i+=st){if(tr&&a[i+3]<128)continue;hs[(a[i]>>3)<<10|(a[i+1]>>3)<<5|a[i+2]>>3]++}},
+  mkP=hs=>{const p0=mkPal(hs,256-off),p=new Uint8Array(768);p.set(p0.subarray(0,(256-off)*3),off*3);return[p0,p]},
+  mkM=p0=>{const lut=new Int16Array(32768).fill(-1),m=256-off;return(r,g,b)=>{const k=(r>>3)<<10|(g>>3)<<5|b>>3;let v=lut[k];if(v>=0)return v;let best=1e9;for(let i=0;i<m;i++){const dr=p0[i*3]-r,dg=p0[i*3+1]-g,db=p0[i*3+2]-b,d=dr*dr*3+dg*dg*4+db*db*2;if(d<best){best=d;v=i}}return lut[k]=v}};
+ let sp0=null,spal=null,smap=null,ly=performance.now();
+ const tickP=async p=>{if(performance.now()-ly>90){busy(msg,p,'',true);await tick();ly=performance.now()}};
+ if(shared){const hs=new Uint32Array(32768),seen=new Set(),uq=new Set(seq).size;let k=0;
+  for(let j=0;j<n;j++){vChk();if(seen.has(seq[j]))continue;seen.add(seq[j]);hst(hs,getA(j),16);k++;await tickP(k/uq*.3)}
+  const r0=mkP(hs);sp0=r0[0];spal=r0[1];smap=mkM(sp0)}
+ const parts=[null],cache=new Map(),base=shared?.3:0,span=shared?.7:1;let prev=null,A=new Uint8Array(w*h),B=new Uint8Array(w*h);
+ for(let j=0;j<n;j++){
+  vChk();const key=seq[j];
+  if(!delta&&cache.has(key)){for(const q of cache.get(key))parts.push(q);await tickP(base+(j+1)/n*span);continue}
+  const a=getA(j);let p0=sp0,pl=spal,mp=smap;
+  if(!shared){const hs=new Uint32Array(32768);hst(hs,a,8);const r1=mkP(hs);p0=r1[0];pl=r1[1];mp=mkM(p0)}
+  if(!parts[0])parts[0]=Uint8Array.from([71,73,70,56,57,97,...u2(w),...u2(h),0xF7,0,0,...pl,33,255,11,...[...'NETSCAPE2.0'].map(s=>s.charCodeAt(0)),3,1,0,0,0]);
+  const idx=delta?A:new Uint8Array(w*h);
+  if(dz)dither(a,w,h,p0,mp,tr,off,idx);else for(let i=0;i<w*h;i++)idx[i]=tr&&a[i*4+3]<128?0:mp(a[i*4],a[i*4+1],a[i*4+2])+off;
+  let x0=0,y0=0,bw=w,bh=h,sub=idx,fl=tr?9:4;
+  if(delta){fl=5;if(prev){let x1=w,y1=h,x2=-1,y2=-1;
+   for(let y=0;y<h;y++){const o=y*w;let f1=-1,f2=-1;for(let xx=0;xx<w;xx++)if(idx[o+xx]!==prev[o+xx]){if(f1<0)f1=xx;f2=xx}if(f1>=0){if(f1<x1)x1=f1;if(f2>x2)x2=f2;if(y<y1)y1=y;y2=y}}
+   if(x2<0){x1=y1=0;x2=y2=0}
+   x0=x1;y0=y1;bw=x2-x1+1;bh=y2-y1+1;sub=new Uint8Array(bw*bh);
+   for(let y=0;y<bh;y++){const o=(y0+y)*w+x0,s=y*bw;for(let xx=0;xx<bw;xx++){const q=idx[o+xx];sub[s+xx]=q===prev[o+xx]?0:q}}}}
+  const fp=[Uint8Array.from([33,0xF9,4,fl,...u2(cs),0,0]),Uint8Array.from([44,...u2(x0),...u2(y0),...u2(bw),...u2(bh),shared?0:0x87])];
+  if(!shared)fp.push(pl);fp.push(Uint8Array.from([8]));
+  const d=lzwEnc(sub);for(let o=0;o<d.length;o+=255){const s=d.subarray(o,o+255);fp.push(Uint8Array.from([s.length]),s)}fp.push(Uint8Array.from([0]));
+  for(const q of fp)parts.push(q);if(!delta)cache.set(key,fp);
+  if(delta){prev=idx;A=B;B=prev}
+  await tickP(base+(j+1)/n*span)}
+ parts.push(Uint8Array.from([0x3B]));return new Blob(parts,{type:'image/gif'})}
+/* Ausgabe bauen (GIF, WebP oder WebM). wm = Wasserzeichen oder null */
+async function fBuild(fm,wm){
+ const seq=fSeq(),n=seq.length;let{w,h}=fDims();if(fm=='webm'){w=Math.max(2,w&~1);h=Math.max(2,h&~1)}
+ const fps=fFps(),bg=fBgEff(fm),tr=bg=='t',c=document.createElement('canvas');c.width=w;c.height=h;FS.dim=[w,h,n];
+ const x=c.getContext('2d',{willReadFrequently:fm=='gif'}),draw=j=>{fDraw(x,FS.items[seq[j]],w,h,bg);if(wm)wmDraw(x,w,h,wm)};
+ try{await document.fonts.load('bold 20px OrcaWM')}catch(e){}
+ if(fm=='gif')return fGif(c,x,draw,seq,Math.max(2,Math.round(100/fps)),tr,$('#fPal').value=='s',+$('#fDi').value==1);
+ if(fm=='webp'){const msg=T('WebP wird kodiert…'),fl=[],mem=new Map(),d=Math.max(20,Math.round(1000/fps));
+  for(let j=0;j<n;j++){vChk();const key=seq[j];let u=mem.get(key);if(!u){draw(j);const b=await toBlobP(c,'image/webp',QW[OF.q]);u=new Uint8Array(await b.arrayBuffer());mem.set(key,u)}fl.push({b:u,d});busy(msg,(j+1)/n,'',true);if(j%3==0)await tick()}
+  return webpBuild(fl,w,h,tr)}
+ const msg=T('WebM wird aufgenommen…');
+ return makeWebm(c,n,draw,()=>1000/fps,OF.q,p=>busy(msg,p,T('Tab im Vordergrund lassen'),true),vChk)}
+async function fGen(){
+ if(FS.run||!FS.items.length)return;fStop();
+ const fm=fmtEff(),wm=fWmN();FS.run=true;vAbort=false;$('#fres').style.display='none';fUpd();
+ let blob=null;
+ try{busy(T(fm=='gif'?'GIF wird kodiert…':fm=='webp'?'WebP wird kodiert…':'WebM wird aufgenommen…'),0,'',true);await paint();blob=await fBuild(fm,wm)}
+ catch(e){if(e!==VABORT){console.error(e);alert(T('Fehler:')+' '+(e&&e.message||e))}}
+ finally{busyOff();FS.run=false;fUpd()}
+ if(!blob)return;
+ FS.blob=blob;FS.fmt=fm;FS.gname=(FS.items[0].name.replace(/\.[^.]+$/,'')||'animation')+'_animation';
+ if(FS.url)URL.revokeObjectURL(FS.url);FS.url=URL.createObjectURL(blob);showMedia($('#fri'),$('#frv'),FS.url,fm);
+ $('#frs').textContent=`\u2066${FS.dim[0]}×${FS.dim[1]}px\u2069, ${FS.dim[2]} ${T('Bilder')}, \u2066${fFmtB(blob.size)}\u2069`;
+ $('#frd').textContent=T(fm=='gif'?'GIF herunterladen':fm=='webp'?'WebP herunterladen':'WebM herunterladen');$('#fEd').style.display=fm=='gif'?'':'none';
+ $('#fres').style.display='block';$('#fres').scrollIntoView({block:'nearest'})}
+$('#fGen').onclick=fGen;
+$('#frd').onclick=async()=>{if(!FS.blob)return;const E=EXT[FS.fmt],wr=await pickSave(FS.gname+'.'+E[0],E[2],E[1],'.'+E[0]);if(wr)await wr(FS.blob)};
+$('#fEd').onclick=async()=>{
+ if(!FS.blob||FS.run||!FS.items.length)return;
+ if(S&&P&&P.layers.length&&!confirm(T('Das aktuelle Projekt im GIF-Editor wird ersetzt. Fortfahren?')))return;
+ FS.run=true;vAbort=false;const wm=fWmN(),nm=FS.gname+'.gif';
+ try{busy(T('GIF wird kodiert…'),0,'',true);await paint();const b=await fBuild('gif',null),buf=await b.arrayBuffer();busyOff();await openSrc(buf,'image/gif',nm);if(S&&S.src.name==nm&&wm){P.wm={...wm};histReset();setUI();draw()}setView('e')}
+ catch(e){busyOff();if(e!==VABORT){console.error(e);alert(T('Fehler:')+' '+(e&&e.message||e))}}
+ finally{FS.run=false;fUpd()}};
+$('#fFile').onchange=e=>{const l=[...e.target.files];e.target.value='';fAdd(l)};
+$('#fSort').onclick=()=>{if(FS.run)return;const c=FS.items[FS.cur];FS.items.sort(fNat);FS.cur=Math.max(0,FS.items.indexOf(c));fStop();fUpd('list')};
+$('#fClear').onclick=()=>{if(FS.run)return;fStop();FS.items=[];FS.cur=0;fUpd('list')};
+['fF','fW','fRev','fPP','fFit','fBg','fPal','fWm','fWmT','fWmP'].forEach(id=>$('#'+id).addEventListener('input',fSet));
+$('#fSl').oninput=e=>{fStop();fShow(+e.target.value)};
+$('#fPlay').onclick=fPlay;
+{const st=$('#fstrip');
+ st.addEventListener('click',e=>{const t=e.target.closest('.th');if(!t||FS.run)return;const i=+t.dataset.i,b=e.target.closest('button');if(b){fOp(b.dataset.a,i);return}fStop();fShow(i)});
+ st.addEventListener('dragstart',e=>{const t=e.target.closest&&e.target.closest('.th');if(!t||FS.run){e.preventDefault();return}FS.dr=+t.dataset.i;e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain','frame')}catch(x){}});
+ st.addEventListener('dragover',e=>{if(FS.dr==null)return;e.preventDefault();e.dataTransfer.dropEffect='move';const t=e.target.closest('.th');st.querySelectorAll('.ov').forEach(q=>q.classList.remove('ov'));if(t)t.classList.add('ov')});
+ st.addEventListener('drop',e=>{if(FS.dr==null)return;e.preventDefault();e.stopPropagation();const t=e.target.closest('.th'),a=FS.dr;FS.dr=null;if(t&&+t.dataset.i!==a)fMove(a,+t.dataset.i);else fUpd('list')});
+ st.addEventListener('dragend',()=>{FS.dr=null;st.querySelectorAll('.ov').forEach(q=>q.classList.remove('ov'))})}
+mkFmt($('#fGen'),'f');
+document.fonts.load('bold 20px OrcaWM').then(()=>{if(FS.items.length)fPrev()}).catch(()=>{});
+if(WM_LOCK)['#wmOn','#vWm','#wmText','#vWmT','#fWm','#fWmT'].forEach(s=>{$(s).disabled=true});
 ubtn();
 panel();setLang(lang);
 </script>

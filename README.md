@@ -2,11 +2,11 @@
 
 **English** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md)
 
-Turn a video into a GIF, change a GIF you already have, or save your result as a small WebP or WebM file. OrcaGif is a single HTML file. Everything runs locally in your browser: no upload, no account, no cookies.
+Turn a video into a GIF, build a GIF from single pictures, change a GIF you already have, or save your result as a small WebP or WebM file. OrcaGif is a single HTML file. Everything runs locally in your browser: no upload, no account, no cookies.
 
 ## Quick start
 1. Open `OrcaGif.html` in your browser.
-2. Pick a tab at the top: **🎬 Video to GIF** (make a GIF from a video) or **🎨 GIF Editor** (change a GIF, picture, video, WebP or WebM you already have).
+2. Pick a tab at the top: **🎬 Video to GIF** (make a GIF from a video), **🖼️ Images to GIF** (put several pictures together) or **🎨 GIF Editor** (change a GIF, picture, video, WebP or WebM you already have).
 3. Choose the file type (GIF, WebP or WebM), click the blue button and download the result.
 
 > The in-app guide “How it works – quick guide & FAQ” at the top of the page explains the same steps in simple words, in all 10 languages.
@@ -15,7 +15,7 @@ Turn a video into a GIF, change a GIF you already have, or save your result as a
 - **GIF** works everywhere (chats, forums, e-mail), but the files are bigger. Not sure? Choose GIF.
 - **WebP** is much smaller than GIF and looks better, and it can have a see-through background. All current browsers show it; some older programs do not.
 - **WebM** is the smallest and smoothest, but it is a video: no see-through background, and creating it takes longer than the clip itself (it is recorded in real time – keep the tab in the foreground).
-- **Quality** (WebP and WebM): High, Medium or Low. Lower quality means a smaller file.
+- **Quality** (WebP and WebM): Very high, High, Medium or Low. Lower quality means a smaller file. Very high is the closest to the original, but the file is the biggest. GIF has no quality setting, because a GIF can only use 256 colours per picture.
 - If WebP or WebM is greyed out, your browser cannot create that format. Use a current version of Chrome, Edge or Firefox.
 
 ## Make a GIF from a video – step by step
@@ -25,6 +25,14 @@ Turn a video into a GIF, change a GIF you already have, or save your result as a
 4. Set **Output width** (how wide the GIF is; 480 is a good start) and **FPS** (pictures per second; 15 looks smooth). Smaller numbers make a smaller file.
 5. Choose the file type and press the blue button. Keep the tab in the foreground until the bar is full.
 6. Press the blue download button. For a GIF you can first press **Edit in GIF Editor** to add text.
+
+## Make a GIF from single pictures – step by step
+1. Click the **🖼️ Images to GIF** tab.
+2. Add your pictures (PNG, JPG, WebP, GIF or BMP): click the button, or drag them onto the page. You can add up to 1000 pictures.
+3. Put them in the right order. **Sort by name** arranges numbered files (1, 2, 10 …) correctly. Use the arrows, or drag a picture in the strip, to move it. ✕ removes it.
+4. Set **Pictures per second** (how fast the animation runs), **Output width** and, if you like, **Reverse** or **Back and forth**. **Fit / Fill / Stretch** decides how pictures with a different shape are placed. **Background** can be see-through, white or black.
+5. Choose the file type and press the blue button. For a GIF you can first press **Edit in GIF Editor** to add text.
+6. Press the blue download button.
 
 ## Change a GIF you already have
 1. Open the **🎨 GIF Editor** tab and choose your file on the left: a GIF, picture, video, **animated WebP** or **WebM**. Drag & drop works too.

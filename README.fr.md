@@ -2,11 +2,11 @@
 
 [English](README.md) · [Deutsch](README.de.md) · **Français** · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md)
 
-Transformez une vidéo en GIF, modifiez un GIF que vous avez déjà ou enregistrez le résultat en WebP ou WebM, des fichiers bien plus légers. OrcaGif tient dans un seul fichier HTML. Tout se passe localement dans votre navigateur : pas d’envoi de fichiers, pas de compte, pas de cookies.
+Transformez une vidéo en GIF, créez un GIF à partir d’images séparées, modifiez un GIF que vous avez déjà ou enregistrez le résultat en WebP ou WebM, des fichiers bien plus légers. OrcaGif tient dans un seul fichier HTML. Tout se passe localement dans votre navigateur : pas d’envoi de fichiers, pas de compte, pas de cookies.
 
 ## Démarrage rapide
 1. Ouvrez `OrcaGif.html` dans votre navigateur.
-2. Choisissez un onglet en haut : **🎬 Vidéo en GIF** (créer un GIF à partir d’une vidéo) ou **🎨 Éditeur GIF** (modifier un GIF, une image, une vidéo, un WebP ou un WebM que vous avez déjà).
+2. Choisissez un onglet en haut : **🎬 Vidéo en GIF** (créer un GIF à partir d’une vidéo), **🖼️ Images en GIF** (assembler plusieurs images) ou **🎨 Éditeur GIF** (modifier un GIF, une image, une vidéo, un WebP ou un WebM que vous avez déjà).
 3. Choisissez le type de fichier (GIF, WebP ou WebM), cliquez sur le bouton bleu et téléchargez le résultat.
 
 > Le guide « Comment ça marche – guide rapide et FAQ » en haut de la page explique les mêmes étapes avec des mots simples, dans les 10 langues.
@@ -15,7 +15,7 @@ Transformez une vidéo en GIF, modifiez un GIF que vous avez déjà ou enregistr
 - **GIF** fonctionne partout (messageries, forums, e-mail), mais les fichiers sont plus lourds. Un doute ? Choisissez GIF.
 - **WebP** est bien plus léger que le GIF, plus beau, et peut avoir un fond transparent. Tous les navigateurs récents l’affichent, certains anciens logiciels non.
 - **WebM** est le plus léger et le plus fluide, mais c’est une vidéo : pas de fond transparent, et la création dure plus longtemps que l’extrait (enregistrement en temps réel – gardez l’onglet au premier plan).
-- **Qualité** (WebP et WebM) : haute, moyenne ou basse. Une qualité plus basse donne un fichier plus léger.
+- **Qualité** (WebP et WebM) : très haute, haute, moyenne ou basse. Une qualité plus basse donne un fichier plus léger. La très haute qualité est la plus proche de l’original, mais le fichier est le plus lourd. Le GIF n’a pas de réglage de qualité, car il ne peut utiliser que 256 couleurs par image.
 - Si WebP ou WebM est grisé, votre navigateur ne peut pas créer ce format. Utilisez une version récente de Chrome, Edge ou Firefox.
 
 ## Créer un GIF à partir d’une vidéo – pas à pas
@@ -25,6 +25,14 @@ Transformez une vidéo en GIF, modifiez un GIF que vous avez déjà ou enregistr
 4. Réglez la **Largeur de sortie** (la largeur du GIF ; 480 est un bon début) et les **FPS** (images par seconde ; 15 paraît fluide). Des valeurs plus petites donnent un fichier plus léger.
 5. Choisissez le type de fichier et appuyez sur le bouton bleu. Gardez l’onglet au premier plan jusqu’à ce que la barre soit pleine.
 6. Appuyez sur le bouton bleu de téléchargement. Pour un GIF, vous pouvez d’abord cliquer sur **Modifier dans l’éditeur GIF** pour ajouter du texte.
+
+## Créer un GIF à partir d’images – pas à pas
+1. Cliquez sur l’onglet **🖼️ Images en GIF**.
+2. Ajoutez vos images (PNG, JPG, WebP, GIF ou BMP) : avec le bouton, ou en les glissant sur la page. Jusqu’à 1000 images sont possibles.
+3. Mettez-les dans le bon ordre. **Trier par nom** range correctement les fichiers numérotés (1, 2, 10 …). Utilisez les flèches, ou faites glisser une image dans la bande, pour la déplacer. ✕ la retire.
+4. Réglez les **Images par seconde** (la vitesse de l’animation), la **Largeur de sortie** et, si vous voulez, **Inverser** ou **Aller et retour**. **Ajuster / Remplir / Étirer** détermine la place des images de forme différente. Le **Fond** peut être transparent, blanc ou noir.
+5. Choisissez le type de fichier et appuyez sur le bouton bleu. Pour un GIF, vous pouvez d’abord cliquer sur **Modifier dans l’éditeur GIF** pour ajouter du texte.
+6. Appuyez sur le bouton bleu de téléchargement.
 
 ## Modifier un GIF que vous avez déjà
 1. Ouvrez l’onglet **🎨 Éditeur GIF** et choisissez votre fichier à gauche : un GIF, une image, une vidéo, un **WebP animé** ou un **WebM**. Le glisser-déposer fonctionne aussi.

@@ -2,11 +2,11 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Español** · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md)
 
-Convierte un vídeo en GIF, edita un GIF que ya tienes o guarda el resultado como WebP o WebM, mucho más ligeros. OrcaGif es un único archivo HTML. Todo funciona en local en tu navegador: sin subir archivos, sin cuenta, sin cookies.
+Convierte un vídeo en GIF, crea un GIF a partir de imágenes sueltas, edita un GIF que ya tienes o guarda el resultado como WebP o WebM, mucho más ligeros. OrcaGif es un único archivo HTML. Todo funciona en local en tu navegador: sin subir archivos, sin cuenta, sin cookies.
 
 ## Inicio rápido
 1. Abre `OrcaGif.html` en tu navegador.
-2. Elige una pestaña arriba: **🎬 Vídeo a GIF** (crear un GIF a partir de un vídeo) o **🎨 Editor de GIF** (editar un GIF, imagen, vídeo, WebP o WebM que ya tienes).
+2. Elige una pestaña arriba: **🎬 Vídeo a GIF** (crear un GIF a partir de un vídeo), **🖼️ Imágenes a GIF** (juntar varias imágenes) o **🎨 Editor de GIF** (editar un GIF, imagen, vídeo, WebP o WebM que ya tienes).
 3. Elige el tipo de archivo (GIF, WebP o WebM), pulsa el botón azul y descarga el resultado.
 
 > La guía «Cómo funciona – guía rápida y preguntas frecuentes» en la parte superior de la página explica los mismos pasos con palabras sencillas, en los 10 idiomas.
@@ -15,7 +15,7 @@ Convierte un vídeo en GIF, edita un GIF que ya tienes o guarda el resultado com
 - **GIF** funciona en todas partes (chats, foros, correo), pero los archivos pesan más. ¿Dudas? Elige GIF.
 - **WebP** es mucho más pequeño que GIF, se ve mejor y puede tener fondo transparente. Todos los navegadores actuales lo muestran; algunos programas antiguos no.
 - **WebM** es el más pequeño y fluido, pero es un vídeo: sin fondo transparente, y crearlo tarda más que el propio fragmento (se graba en tiempo real: mantén la pestaña en primer plano).
-- **Calidad** (WebP y WebM): alta, media o baja. Menos calidad significa un archivo más pequeño.
+- **Calidad** (WebP y WebM): muy alta, alta, media o baja. Menos calidad significa un archivo más pequeño. La calidad muy alta es la más cercana al original, pero el archivo es el más grande. El GIF no tiene ajuste de calidad, porque solo puede usar 256 colores por imagen.
 - Si WebP o WebM aparece atenuado, tu navegador no puede crear ese formato. Usa una versión actual de Chrome, Edge o Firefox.
 
 ## Crear un GIF a partir de un vídeo – paso a paso
@@ -25,6 +25,14 @@ Convierte un vídeo en GIF, edita un GIF que ya tienes o guarda el resultado com
 4. Ajusta el **Ancho de salida** (lo ancho que será el GIF; 480 es un buen punto de partida) y los **FPS** (fotogramas por segundo; 15 se ve fluido). Números más bajos dan un archivo más pequeño.
 5. Elige el tipo de archivo y pulsa el botón azul. Mantén la pestaña en primer plano hasta que la barra se llene.
 6. Pulsa el botón azul de descarga. Si es un GIF, antes puedes pulsar **Editar en el editor de GIF** para añadir texto.
+
+## Crear un GIF a partir de imágenes – paso a paso
+1. Haz clic en la pestaña **🖼️ Imágenes a GIF**.
+2. Añade tus imágenes (PNG, JPG, WebP, GIF o BMP): con el botón o arrastrándolas a la página. Se admiten hasta 1000 imágenes.
+3. Ponlas en el orden correcto. **Ordenar por nombre** coloca bien los archivos numerados (1, 2, 10 …). Usa las flechas, o arrastra una imagen en la tira, para moverla. ✕ la quita.
+4. Ajusta **Imágenes por segundo** (la velocidad de la animación), el **Ancho de salida** y, si quieres, **Invertir** o **Ida y vuelta**. **Ajustar / Llenar / Estirar** decide cómo se colocan las imágenes de otra forma. El **Fondo** puede ser transparente, blanco o negro.
+5. Elige el tipo de archivo y pulsa el botón azul. Si es un GIF, antes puedes pulsar **Editar en el editor de GIF** para añadir texto.
+6. Pulsa el botón azul de descarga.
 
 ## Editar un GIF que ya tienes
 1. Abre la pestaña **🎨 Editor de GIF** y elige tu archivo a la izquierda: un GIF, una imagen, un vídeo, un **WebP animado** o un **WebM**. También funciona arrastrar y soltar.

@@ -2,11 +2,11 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · **Bahasa Indonesia**
 
-Ubah video menjadi GIF, edit GIF yang sudah Anda punya, atau simpan hasilnya sebagai WebP atau WebM yang jauh lebih kecil. OrcaGif hanyalah satu file HTML. Semuanya berjalan lokal di browser Anda: tanpa unggah, tanpa akun, tanpa cookie.
+Ubah video menjadi GIF, buat GIF dari gambar-gambar terpisah, edit GIF yang sudah Anda punya, atau simpan hasilnya sebagai WebP atau WebM yang jauh lebih kecil. OrcaGif hanyalah satu file HTML. Semuanya berjalan lokal di browser Anda: tanpa unggah, tanpa akun, tanpa cookie.
 
 ## Mulai cepat
 1. Buka `OrcaGif.html` di browser Anda.
-2. Pilih tab di bagian atas: **🎬 Video ke GIF** (membuat GIF dari video) atau **🎨 Editor GIF** (mengubah GIF, gambar, video, WebP, atau WebM yang sudah Anda punya).
+2. Pilih tab di bagian atas: **🎬 Video ke GIF** (membuat GIF dari video), **🖼️ Gambar ke GIF** (menggabungkan beberapa gambar) atau **🎨 Editor GIF** (mengubah GIF, gambar, video, WebP, atau WebM yang sudah Anda punya).
 3. Pilih jenis file (GIF, WebP, atau WebM), tekan tombol biru, lalu unduh hasilnya.
 
 > Panduan “Cara kerja – panduan singkat & FAQ” di bagian atas halaman menjelaskan langkah yang sama dengan kata-kata sederhana, dalam 10 bahasa.
@@ -15,7 +15,7 @@ Ubah video menjadi GIF, edit GIF yang sudah Anda punya, atau simpan hasilnya seb
 - **GIF** bisa dipakai di mana saja (obrolan, forum, email), tetapi ukuran filenya lebih besar. Tidak yakin? Pilih GIF.
 - **WebP** jauh lebih kecil daripada GIF, tampilannya lebih bagus, dan bisa memiliki latar transparan. Semua browser terbaru menampilkannya; beberapa program lama tidak.
 - **WebM** paling kecil dan paling mulus, tetapi berupa video: tanpa latar transparan, dan pembuatannya lebih lama daripada klipnya sendiri (direkam secara real time – biarkan tab tetap di depan).
-- **Kualitas** (WebP dan WebM): tinggi, sedang, atau rendah. Kualitas lebih rendah berarti file lebih kecil.
+- **Kualitas** (WebP dan WebM): sangat tinggi, tinggi, sedang, atau rendah. Kualitas lebih rendah berarti file lebih kecil. Kualitas sangat tinggi paling mendekati aslinya, tetapi file-nya paling besar. GIF tidak punya pengaturan kualitas, karena GIF hanya bisa memakai 256 warna per gambar.
 - Jika WebP atau WebM berwarna abu-abu, browser Anda tidak dapat membuat format itu. Gunakan Chrome, Edge, atau Firefox versi terbaru.
 
 ## Membuat GIF dari video – langkah demi langkah
@@ -25,6 +25,14 @@ Ubah video menjadi GIF, edit GIF yang sudah Anda punya, atau simpan hasilnya seb
 4. Atur **Lebar keluaran** (lebar GIF; 480 adalah awal yang baik) dan **FPS** (gambar per detik; 15 terlihat mulus). Angka lebih kecil berarti file lebih kecil.
 5. Pilih jenis file lalu tekan tombol biru. Biarkan tab tetap di depan sampai bilahnya penuh.
 6. Tekan tombol unduh biru. Untuk GIF, Anda bisa lebih dulu menekan **Edit di Editor GIF** untuk menambahkan teks.
+
+## Membuat GIF dari gambar-gambar terpisah – langkah demi langkah
+1. Klik tab **🖼️ Gambar ke GIF**.
+2. Tambahkan gambar Anda (PNG, JPG, WebP, GIF, atau BMP): lewat tombol, atau seret ke halaman. Hingga 1000 gambar bisa ditambahkan.
+3. Atur urutannya. **Urutkan menurut nama** menata file bernomor (1, 2, 10 …) dengan benar. Gunakan panah, atau seret gambar di bilah, untuk memindahkannya. ✕ menghapusnya.
+4. Atur **Gambar per detik** (kecepatan animasi), **Lebar keluaran**, dan jika mau **Balik** atau **Maju mundur**. **Sesuaikan / Isi / Regangkan** menentukan cara gambar dengan bentuk berbeda ditempatkan. **Latar** bisa transparan, putih, atau hitam.
+5. Pilih jenis file lalu tekan tombol biru. Untuk GIF, Anda bisa lebih dulu menekan **Edit di Editor GIF** untuk menambahkan teks.
+6. Tekan tombol unduh biru.
 
 ## Mengubah GIF yang sudah Anda punya
 1. Buka tab **🎨 Editor GIF** dan pilih file Anda di sebelah kiri: GIF, gambar, video, **WebP beranimasi**, atau **WebM**. Seret & lepas juga bisa.

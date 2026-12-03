@@ -2,11 +2,11 @@
 
 [English](README.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md)
 
-Mach aus einem Video ein GIF, bearbeite ein vorhandenes GIF oder speichere das Ergebnis als kleine WebP- oder WebM-Datei. OrcaGif ist eine einzige HTML-Datei. Alles läuft lokal in deinem Browser: kein Upload, kein Konto, keine Cookies.
+Mach aus einem Video ein GIF, baue ein GIF aus einzelnen Bildern, bearbeite ein vorhandenes GIF oder speichere das Ergebnis als kleine WebP- oder WebM-Datei. OrcaGif ist eine einzige HTML-Datei. Alles läuft lokal in deinem Browser: kein Upload, kein Konto, keine Cookies.
 
 ## Schnellstart
 1. Öffne `OrcaGif.html` in deinem Browser.
-2. Wähle oben einen Tab: **🎬 Video zu GIF** (aus einem Video ein GIF machen) oder **🎨 GIF-Editor** (ein vorhandenes GIF, Bild, Video, WebP oder WebM bearbeiten).
+2. Wähle oben einen Tab: **🎬 Video zu GIF** (aus einem Video ein GIF machen), **🖼️ Einzelbilder zu GIF** (mehrere Bilder zu einem GIF zusammensetzen) oder **🎨 GIF-Editor** (ein vorhandenes GIF, Bild, Video, WebP oder WebM bearbeiten).
 3. Wähle den Dateityp (GIF, WebP oder WebM), klicke auf den blauen Knopf und lade das Ergebnis herunter.
 
 > Die Anleitung „So funktioniert’s – Kurzanleitung & FAQ“ oben auf der Seite erklärt dieselben Schritte in einfachen Worten, in allen 10 Sprachen.
@@ -15,7 +15,7 @@ Mach aus einem Video ein GIF, bearbeite ein vorhandenes GIF oder speichere das E
 - **GIF** funktioniert überall (Chats, Foren, E-Mail), die Dateien sind aber größer. Unsicher? Nimm GIF.
 - **WebP** ist viel kleiner als GIF, sieht besser aus und kann einen durchsichtigen Hintergrund haben. Alle aktuellen Browser zeigen es an, manche ältere Programme nicht.
 - **WebM** ist am kleinsten und flüssigsten, aber ein Video: ohne durchsichtigen Hintergrund, und das Erzeugen dauert länger als der Clip selbst (es wird in Echtzeit aufgenommen – den Tab im Vordergrund lassen).
-- **Qualität** (WebP und WebM): Hoch, Mittel oder Niedrig. Niedrigere Qualität ergibt eine kleinere Datei.
+- **Qualität** (WebP und WebM): Sehr hoch, Hoch, Mittel oder Niedrig. Niedrigere Qualität ergibt eine kleinere Datei. Sehr hoch kommt dem Original am nächsten, die Datei ist dafür am größten. Bei GIF gibt es keine Qualitätsauswahl, weil ein GIF pro Bild nur 256 Farben nutzen kann.
 - Ist WebP oder WebM ausgegraut, kann dein Browser dieses Format nicht erzeugen. Nutze eine aktuelle Version von Chrome, Edge oder Firefox.
 
 ## Aus einem Video ein GIF machen – Schritt für Schritt
@@ -25,6 +25,14 @@ Mach aus einem Video ein GIF, bearbeite ein vorhandenes GIF oder speichere das E
 4. Stelle die **Ausgabebreite** ein (wie breit das GIF wird; 480 ist ein guter Start) und die **FPS** (Bilder pro Sekunde; 15 sieht flüssig aus). Kleinere Zahlen ergeben eine kleinere Datei.
 5. Wähle den Dateityp und drücke den blauen Knopf. Lass den Tab im Vordergrund, bis der Balken voll ist.
 6. Drücke den blauen Download-Knopf. Bei einem GIF kannst du vorher auf **Im GIF-Editor bearbeiten** klicken, um Text hinzuzufügen.
+
+## Aus einzelnen Bildern ein GIF machen – Schritt für Schritt
+1. Klicke auf den Tab **🖼️ Einzelbilder zu GIF**.
+2. Füge deine Bilder hinzu (PNG, JPG, WebP, GIF oder BMP): über den Knopf oder per Drag & Drop auf die Seite. Es sind bis zu 1000 Bilder möglich.
+3. Bringe sie in die richtige Reihenfolge. **Nach Namen sortieren** ordnet nummerierte Dateien (1, 2, 10 …) richtig an. Mit den Pfeilen oder durch Ziehen eines Bildes in der Leiste verschiebst du es. ✕ entfernt es.
+4. Stelle **Bilder pro Sekunde** (wie schnell die Animation läuft), **Ausgabebreite** und auf Wunsch **Rückwärts** oder **Hin und zurück** ein. **Einpassen / Füllen / Strecken** legt fest, wie Bilder mit anderer Form platziert werden. Der **Hintergrund** kann durchsichtig, weiß oder schwarz sein.
+5. Wähle den Dateityp und drücke den blauen Knopf. Bei einem GIF kannst du vorher auf **Im GIF-Editor bearbeiten** klicken, um Text hinzuzufügen.
+6. Drücke den blauen Download-Knopf.
 
 ## Ein vorhandenes GIF bearbeiten
 1. Öffne den Tab **🎨 GIF-Editor** und wähle links deine Datei: ein GIF, Bild, Video, **animiertes WebP** oder **WebM**. Drag & Drop geht auch.
