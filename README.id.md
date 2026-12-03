@@ -2,8 +2,6 @@
 
 ## [▶ Buka OrcaGif sekarang](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
 
-[![OrcaGif – banner gelap](OrcaGif-banner-dark.svg)](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
-
 [English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · **Bahasa Indonesia**
 
 Ubah video menjadi GIF, buat GIF dari gambar-gambar terpisah, edit GIF yang sudah Anda punya, atau simpan hasilnya sebagai WebP atau WebM yang jauh lebih kecil. OrcaGif hanyalah satu file HTML. Semuanya berjalan lokal di browser Anda: tanpa unggah, tanpa akun, tanpa cookie.

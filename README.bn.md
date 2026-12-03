@@ -2,8 +2,6 @@
 
 ## [▶ OrcaGif এখনই খুলুন](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
 
-[![OrcaGif – গাঢ় ব্যানার](OrcaGif-banner-dark.svg)](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
-
 [English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · **বাংলা** · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md)
 
 ভিডিও থেকে GIF বানান, একাধিক ছবি থেকে GIF বানান, আপনার কাছে থাকা GIF বদলান, অথবা ফলাফলটি অনেক ছোট WebP বা WebM ফাইল হিসেবে সংরক্ষণ করুন। OrcaGif মাত্র একটি HTML ফাইল। সবকিছু আপনার ব্রাউজারেই লোকালি চলে: কোনো আপলোড নেই, কোনো অ্যাকাউন্ট নেই, কোনো কুকি নেই।

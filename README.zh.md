@@ -2,8 +2,6 @@
 
 ## [▶ 立即打开 OrcaGif](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
 
-[![OrcaGif – 深色横幅](OrcaGif-banner-dark.svg)](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
-
 [English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · **中文** · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md)
 
 把视频变成 GIF，用多张图片制作 GIF，编辑已有的 GIF，或把结果保存为体积更小的 WebP 或 WebM。OrcaGif 只有一个 HTML 文件，一切都在你的浏览器本地运行：不上传、无需账号、没有 Cookie。

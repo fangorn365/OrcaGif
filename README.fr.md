@@ -2,8 +2,6 @@
 
 ## [▶ Ouvrir OrcaGif maintenant](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
 
-[![OrcaGif – bannière sombre](OrcaGif-banner-dark.svg)](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
-
 [English](README.md) · [Deutsch](README.de.md) · **Français** · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md)
 
 Transformez une vidéo en GIF, créez un GIF à partir d’images séparées, modifiez un GIF que vous avez déjà ou enregistrez le résultat en WebP ou WebM, des fichiers bien plus légers. OrcaGif tient dans un seul fichier HTML. Tout se passe localement dans votre navigateur : pas d’envoi de fichiers, pas de compte, pas de cookies.
