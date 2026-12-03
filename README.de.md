@@ -1,5 +1,9 @@
 # OrcaGif – Kostenloser & privater GIF-Maker und -Editor
 
+## [▶ OrcaGif jetzt öffnen](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
+
+[![OrcaGif – dunkles Banner](OrcaGif-banner-dark.svg)](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
+
 [English](README.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md)
 
 Mach aus einem Video ein GIF, baue ein GIF aus einzelnen Bildern, bearbeite ein vorhandenes GIF oder speichere das Ergebnis als kleine WebP- oder WebM-Datei. OrcaGif ist eine einzige HTML-Datei. Alles läuft lokal in deinem Browser: kein Upload, kein Konto, keine Cookies.

@@ -1,5 +1,9 @@
 # OrcaGif – मुफ़्त और निजी GIF मेकर व एडिटर
 
+## [▶ OrcaGif अभी खोलें](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
+
+[![OrcaGif – गहरा बैनर](OrcaGif-banner-dark.svg)](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
+
 [English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [العربية](README.ar.md) · **हिन्दी** · [中文](README.zh.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md)
 
 वीडियो से GIF बनाएँ, अलग-अलग तस्वीरों से GIF बनाएँ, पहले से मौजूद GIF को बदलें, या नतीजे को बहुत छोटी WebP या WebM फ़ाइल के रूप में सहेजें। OrcaGif सिर्फ़ एक HTML फ़ाइल है। सब कुछ आपके ब्राउज़र में लोकल रूप से चलता है: कोई अपलोड नहीं, कोई अकाउंट नहीं, कोई कुकीज़ नहीं।

@@ -1,5 +1,9 @@
 # OrcaGif – صانع ومحرر GIF مجاني وخاص
 
+## [▶ افتح OrcaGif الآن](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
+
+[![OrcaGif – لافتة داكنة](OrcaGif-banner-dark.svg)](https://fangorn365.github.io/OrcaGif/OrcaGif.html)
+
 [English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · **العربية** · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md)
 
 حوّل فيديو إلى GIF، أو أنشئ GIF من عدة صور منفصلة، أو عدّل ملف GIF لديك، أو احفظ النتيجة بصيغة WebP أو WebM الأصغر حجمًا بكثير. OrcaGif ملف HTML واحد. كل شيء يعمل محليًا داخل متصفحك: بدون رفع ملفات، وبدون حساب، وبدون ملفات تعريف ارتباط.
