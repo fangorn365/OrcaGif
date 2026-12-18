@@ -88,5 +88,11 @@ Gunakan **Lebar keluaran** yang lebih kecil, **FPS** lebih rendah, atau klip leb
 
 > MP4 memerlukan Chrome atau Edge versi terbaru. Jika MP4 tidak bisa dipilih, pilih WebM.
 
+### Bingkai dan menyimpan
+- **Bingkai:** di bawah video terlihat waktu dan nomor bingkai, misalnya `0:00.6 / 0:03.0 · Bingkai 20/89`. Dengan **-5**, **-1**, **+1**, **+5** atau tombol panah **←** dan **→** (dengan Shift: 5 bingkai), Anda berpindah bingkai demi bingkai.
+- **Bingkai awal** dan **Bingkai akhir** memilih bagian dalam bingkai. Kolom waktu **Awal** dan **Akhir** ikut berubah.
+- **Terlihat dari bingkai** dan **hingga bingkai** menunjukkan kapan teks, gambar, atau coretan ditampilkan. Keyframe juga ditampilkan sebagai nomor bingkai.
+- **Simpan** dan **File proyek ↓ / ↑** bekerja seperti di GIF Editor. Video disimpan bersama proyek, sehingga file proyek menjadi besar untuk video panjang.
+
 ---
 Proyek pribadi nonkomersial. Penghitung kunjungan anonim tanpa cookie ([GoatCounter](https://www.goatcounter.com)). Kontak: Discord (tautan di footer aplikasi).

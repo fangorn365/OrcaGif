@@ -88,5 +88,11 @@ Nimm eine kleinere **Ausgabebreite**, weniger **FPS** oder einen kürzeren Clip 
 
 > MP4 braucht einen aktuellen Chrome oder Edge. Ist MP4 ausgegraut, nimm WebM.
 
+### Bilder zählen und Projekt speichern
+- **Bilder:** Unter dem Video siehst du Zeit und Bildnummer, z. B. `0:00.6 / 0:03.0 · Bild 20/89`. Mit **-5**, **-1**, **+1**, **+5** oder den Pfeiltasten **←** und **→** (mit Shift: 5 Bilder) springst du Bild für Bild.
+- **Start-Bild** und **End-Bild** wählen den Teil des Videos in Bildern. Die Zeitfelder **Start** und **End** ändern sich dabei mit.
+- **Sichtbar ab Bild** und **bis Bild** zeigen, wann ein Text, ein Bild oder eine Zeichnung zu sehen ist. Keyframes werden ebenfalls als Bildnummern angezeigt.
+- **Speichern** und **Projektdatei ↓ / ↑** funktionieren wie im GIF-Editor. Das Video wird mit dem Projekt gespeichert, daher wird die Projektdatei bei langen Videos groß.
+
 ---
 Persönliches, nicht-kommerzielles Projekt. Anonymer Besucherzähler ohne Cookies ([GoatCounter](https://www.goatcounter.com)). Kontakt: Discord (Link in der Fußzeile der App).

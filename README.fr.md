@@ -88,5 +88,11 @@ Utilisez une **Largeur de sortie** plus petite, moins de **FPS** ou un extrait p
 
 > Le MP4 nécessite une version récente de Chrome ou Edge. Si le MP4 est grisé, choisissez WebM.
 
+### Images et enregistrement
+- **Images :** sous la vidéo, vous voyez l’heure et le numéro d’image, par ex. `0:00.6 / 0:03.0 · Image 20/89`. Avec **-5**, **-1**, **+1**, **+5** ou les touches **←** et **→** (avec Maj : 5 images), vous avancez image par image.
+- **Image de début** et **Image de fin** choisissent la partie en images. Les champs de temps **Début** et **Fin** changent avec eux.
+- **Visible à partir de l’image** et **jusqu’à l’image** indiquent quand un texte, une image ou un dessin s’affiche. Les images clés sont aussi indiquées par leur numéro d’image.
+- **Enregistrer** et **Fichier du projet ↓ / ↑** fonctionnent comme dans l’éditeur GIF. La vidéo est enregistrée avec le projet : avec une longue vidéo, le fichier du projet devient donc volumineux.
+
 ---
 Projet personnel non commercial. Compteur de visites anonyme et sans cookies ([GoatCounter](https://www.goatcounter.com)). Contact : Discord (lien dans le pied de page de l’application).

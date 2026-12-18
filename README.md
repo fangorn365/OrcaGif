@@ -88,5 +88,11 @@ Use a smaller **Output width**, fewer **FPS** or a shorter clip – or choose **
 
 > MP4 needs a current version of Chrome or Edge. If MP4 is greyed out, choose WebM.
 
+### Frames and saving
+- **Frames:** under the video you see the time and the frame number, e.g. `0:00.6 / 0:03.0 · Frame 20/89`. Jump with **-5**, **-1**, **+1**, **+5** or the arrow keys **←** and **→** (with Shift: 5 frames).
+- **Start frame** and **End frame** choose the part in frames. The time fields **Start** and **End** change with them.
+- **Visible from frame** and **to frame** show when each text, picture or drawing is shown. Keyframes are listed as frame numbers too.
+- **Save** and **Project file ↓ / ↑** work as in the GIF Editor. The video is saved with the project, so a project with a long video becomes a large file.
+
 ---
 Personal non-commercial project. Anonymous, cookie-free visit counter ([GoatCounter](https://www.goatcounter.com)). Contact: Discord (link in the app footer).

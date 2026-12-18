@@ -88,5 +88,11 @@ Usa un **Ancho de salida** menor, menos **FPS** o un fragmento más corto, o eli
 
 > MP4 necesita una versión actual de Chrome o Edge. Si MP4 está desactivado, elige WebM.
 
+### Fotogramas y guardado
+- **Fotogramas:** debajo del vídeo ves la hora y el número de fotograma, p. ej. `0:00.6 / 0:03.0 · Fotograma 20/89`. Con **-5**, **-1**, **+1**, **+5** o las flechas **←** y **→** (con Mayús: 5 fotogramas), avanzas fotograma a fotograma.
+- **Fotograma inicial** y **Fotograma final** eligen la parte en fotogramas. Los campos de tiempo **Inicio** y **Fin** cambian con ellos.
+- **Visible desde el fotograma** y **hasta el fotograma** indican cuándo se ve un texto, una imagen o un dibujo. Los keyframes también se muestran como números de fotograma.
+- **Guardar** y **Archivo del proyecto ↓ / ↑** funcionan como en el editor GIF. El vídeo se guarda con el proyecto, así que con vídeos largos el archivo del proyecto será grande.
+
 ---
 Proyecto personal sin ánimo de lucro. Contador de visitas anónimo y sin cookies ([GoatCounter](https://www.goatcounter.com)). Contacto: Discord (enlace en el pie de la aplicación).

@@ -88,5 +88,11 @@ Use uma **Largura de saída** menor, menos **FPS** ou um trecho mais curto – o
 
 > O MP4 precisa de uma versão atual do Chrome ou Edge. Se o MP4 estiver desativado, escolha WebM.
 
+### Quadros e salvamento
+- **Quadros:** abaixo do vídeo você vê o tempo e o número do quadro, por exemplo `0:00.6 / 0:03.0 · Quadro 20/89`. Com **-5**, **-1**, **+1**, **+5** ou as setas **←** e **→** (com Shift: 5 quadros), você avança quadro a quadro.
+- **Quadro inicial** e **Quadro final** escolhem a parte em quadros. Os campos de tempo **Início** e **Fim** mudam junto.
+- **Visível a partir do quadro** e **até o quadro** mostram quando um texto, imagem ou desenho aparece. Os keyframes também aparecem como números de quadro.
+- **Salvar** e **Arquivo do projeto ↓ / ↑** funcionam como no Editor de GIF. O vídeo é salvo com o projeto, por isso o arquivo do projeto fica grande com vídeos longos.
+
 ---
 Projeto pessoal sem fins comerciais. Contador de visitas anônimo e sem cookies ([GoatCounter](https://www.goatcounter.com)). Contato: Discord (link no rodapé do aplicativo).
