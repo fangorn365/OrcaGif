@@ -8,7 +8,7 @@ Ubah video menjadi GIF, buat GIF dari gambar-gambar terpisah, edit GIF yang suda
 
 ## Mulai cepat
 1. Buka `OrcaGif.html` di browser Anda.
-2. Pilih tab di bagian atas: **🎬 Video ke GIF** (membuat GIF dari video), **🖼️ Gambar ke GIF** (menggabungkan beberapa gambar) atau **🎨 Editor GIF** (mengubah GIF, gambar, video, WebP, atau WebM yang sudah Anda punya).
+2. Pilih tab di bagian atas: **🎬 Video ke GIF** (membuat GIF dari video), **🖼️ Gambar ke GIF** (menggabungkan beberapa gambar), **🎨 Editor GIF** (mengubah GIF, gambar, video, WebP, atau WebM yang sudah Anda punya) atau **🔤 Teks di video** (memberi teks, gambar, dan coretan pada video).
 3. Pilih jenis file (GIF, WebP, atau WebM), tekan tombol biru, lalu unduh hasilnya.
 
 > Panduan “Cara kerja – panduan singkat & FAQ” di bagian atas halaman menjelaskan langkah yang sama dengan kata-kata sederhana, dalam 10 bahasa.
@@ -77,6 +77,16 @@ Gunakan **Lebar keluaran** yang lebih kecil, **FPS** lebih rendah, atau klip leb
 
 ## Pintasan
 `Ctrl+Z` urungkan · `Ctrl+Y` ulangi · `Ctrl+S` simpan · `Ctrl+D` duplikat lapisan · `←` `→` bingkai sebelumnya / berikutnya · klik dua kali teks = edit · `I` / `O` atur awal / akhir (Video ke GIF)
+
+## Memberi teks pada video – langkah demi langkah
+1. Klik tab **🔤 Teks di video** di bagian atas.
+2. Pilih video Anda di sebelah kiri, atau seret ke jendela. Tidak ada yang diunggah.
+3. Tambahkan teks, gambar, dan coretan dengan **+ Teks**, **+ Gambar** dan **✏️ Gambar** (menggambar), seperti di GIF Editor. **Tampil dari (detik)** dan **sampai (detik)** menentukan kapan lapisan ditampilkan. Keyframe dan watermark juga bekerja di sini.
+4. Atur **Mulai** dan **Akhir** untuk memilih bagian video yang diekspor. Suara tetap ikut.
+5. Pilih **format file** (WebM atau MP4) dan **kualitas**, lalu tekan **Buat video**.
+6. Perekaman berjalan real-time: video 2 menit butuh 2 menit. Biarkan tab tetap di depan. Lalu tekan tombol unduh.
+
+> MP4 memerlukan Chrome atau Edge versi terbaru. Jika MP4 tidak bisa dipilih, pilih WebM.
 
 ---
 Proyek pribadi nonkomersial. Penghitung kunjungan anonim tanpa cookie ([GoatCounter](https://www.goatcounter.com)). Kontak: Discord (tautan di footer aplikasi).

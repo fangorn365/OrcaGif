@@ -8,7 +8,7 @@ Transforme um vídeo em GIF, crie um GIF a partir de imagens separadas, edite um
 
 ## Início rápido
 1. Abra `OrcaGif.html` no seu navegador.
-2. Escolha uma guia no topo: **🎬 Vídeo para GIF** (criar um GIF a partir de um vídeo), **🖼️ Imagens para GIF** (juntar várias imagens) ou **🎨 Editor de GIF** (editar um GIF, imagem, vídeo, WebP ou WebM que você já tem).
+2. Escolha uma guia no topo: **🎬 Vídeo para GIF** (criar um GIF a partir de um vídeo), **🖼️ Imagens para GIF** (juntar várias imagens), **🎨 Editor de GIF** (editar um GIF, imagem, vídeo, WebP ou WebM que você já tem) ou **🔤 Texto no vídeo** (colocar texto, imagens e desenhos em um vídeo).
 3. Escolha o tipo de arquivo (GIF, WebP ou WebM), clique no botão azul e baixe o resultado.
 
 > O guia “Como funciona – guia rápido e perguntas frequentes” no topo da página explica os mesmos passos em palavras simples, nos 10 idiomas.
@@ -77,6 +77,16 @@ Use uma **Largura de saída** menor, menos **FPS** ou um trecho mais curto – o
 
 ## Atalhos
 `Ctrl+Z` desfazer · `Ctrl+Y` refazer · `Ctrl+S` salvar · `Ctrl+D` duplicar camada · `←` `→` quadro anterior / seguinte · clique duplo em um texto = editá-lo · `I` / `O` início / fim (Vídeo para GIF)
+
+## Colocar texto num vídeo – passo a passo
+1. Clique na aba **🔤 Texto no vídeo** no topo.
+2. Escolha seu vídeo à esquerda ou arraste-o para a janela. Ele não é enviado para lugar nenhum.
+3. Adicione texto, imagens ou desenhos com **+ Texto**, **+ Imagem** e **✏️ Desenhar**, como no Editor de GIF. **Visível a partir de (seg.)** e **até (seg.)** definem quando uma camada aparece. Quadros-chave e a marca d’água também funcionam aqui.
+4. Ajuste **Início** e **Fim** para escolher a parte do vídeo que será exportada. O som é mantido.
+5. Escolha o **formato do arquivo** (WebM ou MP4) e a **qualidade** e pressione **Criar vídeo**.
+6. A gravação é em tempo real: um vídeo de 2 minutos leva 2 minutos. Mantenha a aba em primeiro plano. Depois, clique no botão de download.
+
+> O MP4 precisa de uma versão atual do Chrome ou Edge. Se o MP4 estiver desativado, escolha WebM.
 
 ---
 Projeto pessoal sem fins comerciais. Contador de visitas anônimo e sem cookies ([GoatCounter](https://www.goatcounter.com)). Contato: Discord (link no rodapé do aplicativo).

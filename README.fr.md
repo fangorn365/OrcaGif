@@ -8,7 +8,7 @@ Transformez une vidéo en GIF, créez un GIF à partir d’images séparées, mo
 
 ## Démarrage rapide
 1. Ouvrez `OrcaGif.html` dans votre navigateur.
-2. Choisissez un onglet en haut : **🎬 Vidéo en GIF** (créer un GIF à partir d’une vidéo), **🖼️ Images en GIF** (assembler plusieurs images) ou **🎨 Éditeur GIF** (modifier un GIF, une image, une vidéo, un WebP ou un WebM que vous avez déjà).
+2. Choisissez un onglet en haut : **🎬 Vidéo en GIF** (créer un GIF à partir d’une vidéo), **🖼️ Images en GIF** (assembler plusieurs images), **🎨 Éditeur GIF** (modifier un GIF, une image, une vidéo, un WebP ou un WebM que vous avez déjà) ou **🔤 Texte sur vidéo** (ajouter du texte, des images et des dessins à une vidéo).
 3. Choisissez le type de fichier (GIF, WebP ou WebM), cliquez sur le bouton bleu et téléchargez le résultat.
 
 > Le guide « Comment ça marche – guide rapide et FAQ » en haut de la page explique les mêmes étapes avec des mots simples, dans les 10 langues.
@@ -77,6 +77,16 @@ Utilisez une **Largeur de sortie** plus petite, moins de **FPS** ou un extrait p
 
 ## Raccourcis
 `Ctrl+Z` annuler · `Ctrl+Y` rétablir · `Ctrl+S` enregistrer · `Ctrl+D` dupliquer le calque · `←` `→` image précédente / suivante · double-clic sur un texte = le modifier · `I` / `O` début / fin (Vidéo en GIF)
+
+## Ajouter du texte à une vidéo – pas à pas
+1. Cliquez sur l’onglet **🔤 Texte sur vidéo** en haut.
+2. Choisissez votre vidéo à gauche, ou glissez-la dans la fenêtre. Elle n’est envoyée nulle part.
+3. Ajoutez du texte, des images ou des dessins avec **+ Texte**, **+ Image** et **✏️ Dessiner**, comme dans l’éditeur GIF. **Visible à partir de (s)** et **jusqu’à (s)** déterminent quand un calque s’affiche. Les images clés et le filigrane fonctionnent aussi ici.
+4. Réglez **Début** et **Fin** pour choisir la partie de la vidéo à exporter. Le son est conservé.
+5. Choisissez le **format de fichier** (WebM ou MP4) et la **qualité**, puis cliquez sur **Créer la vidéo**.
+6. L’enregistrement se fait en temps réel : une vidéo de 2 minutes prend 2 minutes. Gardez l’onglet au premier plan. Ensuite, cliquez sur le bouton de téléchargement.
+
+> Le MP4 nécessite une version récente de Chrome ou Edge. Si le MP4 est grisé, choisissez WebM.
 
 ---
 Projet personnel non commercial. Compteur de visites anonyme et sans cookies ([GoatCounter](https://www.goatcounter.com)). Contact : Discord (lien dans le pied de page de l’application).

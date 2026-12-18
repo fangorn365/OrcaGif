@@ -8,7 +8,7 @@ Turn a video into a GIF, build a GIF from single pictures, change a GIF you alre
 
 ## Quick start
 1. Open `OrcaGif.html` in your browser.
-2. Pick a tab at the top: **🎬 Video to GIF** (make a GIF from a video), **🖼️ Images to GIF** (put several pictures together) or **🎨 GIF Editor** (change a GIF, picture, video, WebP or WebM you already have).
+2. Pick a tab at the top: **🎬 Video to GIF** (make a GIF from a video), **🖼️ Images to GIF** (put several pictures together), **🎨 GIF Editor** (change a GIF, picture, video, WebP or WebM you already have) or **🔤 Text on Video** (put text, pictures and drawings on a video).
 3. Choose the file type (GIF, WebP or WebM), click the blue button and download the result.
 
 > The in-app guide “How it works – quick guide & FAQ” at the top of the page explains the same steps in simple words, in all 10 languages.
@@ -77,6 +77,16 @@ Use a smaller **Output width**, fewer **FPS** or a shorter clip – or choose **
 
 ## Shortcuts
 `Ctrl+Z` undo · `Ctrl+Y` redo · `Ctrl+S` save · `Ctrl+D` duplicate layer · `←` `→` previous / next frame · double-click a text = edit it · `I` / `O` set start / end (Video to GIF)
+
+## Put text on a video – step by step
+1. Click the **🔤 Text on Video** tab at the top.
+2. Choose your video on the left, or drag it into the window. It is not uploaded anywhere.
+3. Add text, pictures or drawings with **+ Text**, **+ Image** and **✏️ Draw**, just as in the GIF Editor. **Visible from (sec.)** and **until (sec.)** decide when a layer is shown. Keyframes and the watermark work here too.
+4. Set **Start** and **End** to choose the part of the video to export. The sound is kept.
+5. Choose the **file type** (WebM or MP4) and the **quality**, then press **Create video**.
+6. Recording runs in real time: a 2-minute video takes 2 minutes. Keep the tab in the foreground. Then press the download button.
+
+> MP4 needs a current version of Chrome or Edge. If MP4 is greyed out, choose WebM.
 
 ---
 Personal non-commercial project. Anonymous, cookie-free visit counter ([GoatCounter](https://www.goatcounter.com)). Contact: Discord (link in the app footer).

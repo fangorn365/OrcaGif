@@ -8,7 +8,7 @@ Mach aus einem Video ein GIF, baue ein GIF aus einzelnen Bildern, bearbeite ein 
 
 ## Schnellstart
 1. Öffne `OrcaGif.html` in deinem Browser.
-2. Wähle oben einen Tab: **🎬 Video zu GIF** (aus einem Video ein GIF machen), **🖼️ Einzelbilder zu GIF** (mehrere Bilder zu einem GIF zusammensetzen) oder **🎨 GIF-Editor** (ein vorhandenes GIF, Bild, Video, WebP oder WebM bearbeiten).
+2. Wähle oben einen Tab: **🎬 Video zu GIF** (aus einem Video ein GIF machen), **🖼️ Einzelbilder zu GIF** (mehrere Bilder zu einem GIF zusammensetzen), **🎨 GIF-Editor** (ein vorhandenes GIF, Bild, Video, WebP oder WebM bearbeiten) oder **🔤 Text auf Video** (Text, Bilder und Zeichnungen auf ein Video setzen).
 3. Wähle den Dateityp (GIF, WebP oder WebM), klicke auf den blauen Knopf und lade das Ergebnis herunter.
 
 > Die Anleitung „So funktioniert’s – Kurzanleitung & FAQ“ oben auf der Seite erklärt dieselben Schritte in einfachen Worten, in allen 10 Sprachen.
@@ -77,6 +77,16 @@ Nimm eine kleinere **Ausgabebreite**, weniger **FPS** oder einen kürzeren Clip 
 
 ## Tastenkürzel
 `Strg+Z` Rückgängig · `Strg+Y` Wiederholen · `Strg+S` Speichern · `Strg+D` Ebene duplizieren · `←` `→` voriges / nächstes Bild · Doppelklick auf einen Text = bearbeiten · `I` / `O` Start / Ende setzen (Video zu GIF)
+
+## Text auf ein Video setzen – Schritt für Schritt
+1. Klicke oben auf den Tab **🔤 Text auf Video**.
+2. Wähle links dein Video oder ziehe es ins Fenster. Es wird nirgendwo hochgeladen.
+3. Füge mit **+ Text**, **+ Bild** und **✏️ Zeichnen** Text, Bilder oder Zeichnungen hinzu, genau wie im GIF-Editor. **Sichtbar ab (Sek.)** und **bis (Sek.)** bestimmen, wann eine Ebene zu sehen ist. Keyframes und das Wasserzeichen funktionieren hier ebenfalls.
+4. Mit **Start** und **Ende** wählst du den Teil des Videos, der exportiert wird. Der Ton bleibt erhalten.
+5. Wähle den **Dateityp** (WebM oder MP4) und die **Qualität** und drücke **Video erzeugen**.
+6. Die Aufnahme läuft in Echtzeit: Ein 2-Minuten-Video braucht 2 Minuten. Lass den Tab im Vordergrund. Danach drückst du den Download-Knopf.
+
+> MP4 braucht einen aktuellen Chrome oder Edge. Ist MP4 ausgegraut, nimm WebM.
 
 ---
 Persönliches, nicht-kommerzielles Projekt. Anonymer Besucherzähler ohne Cookies ([GoatCounter](https://www.goatcounter.com)). Kontakt: Discord (Link in der Fußzeile der App).
